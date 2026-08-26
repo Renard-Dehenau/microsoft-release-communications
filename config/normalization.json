@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "default_language": "en",
+  "field_aliases": {
+    "source_id": [
+      "id",
+      "Id",
+      "ID",
+      "guid",
+      "Guid",
+      "messageId",
+      "MessageId",
+      "roadmapId",
+      "RoadmapId"
+    ],
+    "title": [
+      "title",
+      "Title",
+      "name",
+      "Name",
+      "subject",
+      "Subject"
+    ],
+    "summary": [
+      "summary",
+      "Summary",
+      "description",
+      "Description",
+      "details",
+      "Details",
+      "body",
+      "Body"
+    ],
+    "status": [
+      "status",
+      "Status",
+      "state",
+      "State",
+      "publicRoadmapStatus",
+      "PublicRoadmapStatus"
+    ],
+    "product": [
+      "product",
+      "Product",
+      "service",
+      "Service",
+      "productName",
+      "ProductName"
+    ],
+    "category": [
+      "category",
+      "Category",
+      "releaseType",
+      "ReleaseType"
+    ],
+    "published_date": [
+      "publishedDate",
+      "PublishedDate",
+      "publicationDate",
+      "PublicationDate",
+      "createdDate",
+      "CreatedDate",
+      "createdDateTime",
+      "CreatedDateTime"
+    ],
+    "modified_date": [
+      "modifiedDate",
+      "ModifiedDate",
+      "lastModifiedDate",
+      "LastModifiedDate",
+      "lastModifiedDateTime",
+      "LastModifiedDateTime",
+      "updatedDate",
+      "UpdatedDate"
+    ],
+    "release_date": [
+      "releaseDate",
+      "ReleaseDate",
+      "generalAvailabilityDate",
+      "GeneralAvailabilityDate",
+      "availabilityDate",
+      "AvailabilityDate"
+    ],
+    "start_date": [
+      "startDate",
+      "StartDate",
+      "previewDate",
+      "PreviewDate"
+    ],
+    "end_date": [
+      "endDate",
+      "EndDate",
+      "retirementDate",
+      "RetirementDate",
+      "endOfSupportDate",
+      "EndOfSupportDate"
+    ],
+    "url": [
+      "url",
+      "Url",
+      "URL",
+      "link",
+      "Link",
+      "moreInfoLink",
+      "MoreInfoLink",
+      "roadmapLink",
+      "RoadmapLink"
+    ],
+    "tags": [
+      "tags",
+      "Tags"
+    ],
+    "products": [
+      "products",
+      "Products"
+    ],
+    "platforms": [
+      "platforms",
+      "Platforms"
+    ],
+    "cloud_instances": [
+      "cloudInstances",
+      "CloudInstances",
+      "cloudInstance",
+      "CloudInstance"
+    ]
+  }
+}

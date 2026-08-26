@@ -1,0 +1,93 @@
+name: Export Microsoft release communications
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "15 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: microsoft-release-communications
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: |
+          pytest -q
+
+      - name: Download and transform sources
+        run: |
+          python src/export_release_communications.py
+
+      - name: Validate combined CSV
+        run: |
+          test -s \
+            data/normalized/microsoft-release-communications.csv
+
+      - name: Validate M365 CSV
+        run: |
+          test -s \
+            data/normalized/m365-release-communications.csv
+
+      - name: Validate Azure CSV
+        run: |
+          test -s \
+            data/normalized/azure-release-communications.csv
+
+      - name: Display source schema
+        run: |
+          cat data/metadata/source-schema.json
+
+      - name: Display pipeline metadata
+        run: |
+          cat data/metadata/last-run.json
+
+      - name: Commit updated datasets
+        run: |
+          git config \
+            user.name \
+            "release-communications-bot"
+
+          git config \
+            user.email \
+            "release-communications-bot@users.noreply.github.com"
+
+          git add \
+            data/raw \
+            data/normalized \
+            data/history \
+            data/rejected \
+            data/metadata
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          git commit \
+            -m "Update Microsoft release communications"
+
+          git push

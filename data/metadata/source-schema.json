@@ -1,0 +1,141 @@
+{
+  "M365": {
+    "ApiUrl": "https://microsoft.com/releasecommunications/api/v2/M365",
+    "RecordPath": "value",
+    "RecordCount": 1787,
+    "Fields": [
+      "availabilities",
+      "cloudInstances",
+      "created",
+      "description",
+      "generalAvailabilityDate",
+      "id",
+      "locale",
+      "modified",
+      "moreInfoUrls",
+      "platforms",
+      "previewAvailabilityDate",
+      "products",
+      "releaseRings",
+      "status",
+      "title"
+    ],
+    "FieldTypes": {
+      "availabilities": [
+        "list"
+      ],
+      "cloudInstances": [
+        "list"
+      ],
+      "created": [
+        "str"
+      ],
+      "description": [
+        "str"
+      ],
+      "generalAvailabilityDate": [
+        "str"
+      ],
+      "id": [
+        "int"
+      ],
+      "locale": [
+        "NoneType"
+      ],
+      "modified": [
+        "str"
+      ],
+      "moreInfoUrls": [
+        "list"
+      ],
+      "platforms": [
+        "list"
+      ],
+      "previewAvailabilityDate": [
+        "NoneType",
+        "str"
+      ],
+      "products": [
+        "list"
+      ],
+      "releaseRings": [
+        "list"
+      ],
+      "status": [
+        "str"
+      ],
+      "title": [
+        "str"
+      ]
+    }
+  },
+  "AZURE": {
+    "ApiUrl": "https://microsoft.com/releasecommunications/api/v2/azure",
+    "RecordPath": "value",
+    "RecordCount": 100,
+    "Fields": [
+      "availabilities",
+      "created",
+      "description",
+      "generalAvailabilityDate",
+      "id",
+      "locale",
+      "modified",
+      "previewAvailabilityDate",
+      "privatePreviewAvailabilityDate",
+      "productCategories",
+      "products",
+      "status",
+      "tags",
+      "title"
+    ],
+    "FieldTypes": {
+      "availabilities": [
+        "list"
+      ],
+      "created": [
+        "str"
+      ],
+      "description": [
+        "str"
+      ],
+      "generalAvailabilityDate": [
+        "NoneType",
+        "str"
+      ],
+      "id": [
+        "str"
+      ],
+      "locale": [
+        "NoneType"
+      ],
+      "modified": [
+        "str"
+      ],
+      "previewAvailabilityDate": [
+        "NoneType",
+        "str"
+      ],
+      "privatePreviewAvailabilityDate": [
+        "NoneType",
+        "str"
+      ],
+      "productCategories": [
+        "list"
+      ],
+      "products": [
+        "list"
+      ],
+      "status": [
+        "NoneType",
+        "str"
+      ],
+      "tags": [
+        "list"
+      ],
+      "title": [
+        "str"
+      ]
+    }
+  }
+}

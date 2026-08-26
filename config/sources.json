@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "source_key": "M365",
+      "source_system": "MICROSOFT_365",
+      "source_type": "RELEASE_COMMUNICATION",
+      "url": "https://microsoft.com/releasecommunications/api/v2/M365"
+    },
+    {
+      "source_key": "AZURE",
+      "source_system": "MICROSOFT_AZURE",
+      "source_type": "RELEASE_COMMUNICATION",
+      "url": "https://microsoft.com/releasecommunications/api/v2/azure"
+    }
+  ],
+  "request": {
+    "timeout_seconds": 90,
+    "maximum_retries": 3,
+    "user_agent": "infrabel-release-communications-export/1.0"
+  }
+}
