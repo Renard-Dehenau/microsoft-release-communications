@@ -35,7 +35,8 @@ jobs:
           done < "$RUNNER_TEMP/obsolete-cache-ids"
           echo 'Actions caches after cleanup:'
           gh api --paginate "repos/$GITHUB_REPOSITORY/actions/caches?per_page=100" --jq '.actions_caches[] | [.id,.key,.size_in_bytes] | @tsv'
-      - name: Start remaining operational exports
+      # Subscription-free validation: dispatch all standard source exports (no historical backfill).
+      - name: Start all regular operational exports
         if: ${{ always() && !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
