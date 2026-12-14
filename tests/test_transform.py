@@ -163,3 +163,37 @@ def test_hash_is_stable():
     )
 
     assert result_1 == result_2
+def test_run_statistics_reconcile_snapshot(tmp_path, monkeypatch):
+    import pandas as pd
+    import export_release_communications as e
+    monkeypatch.setattr(e, "METADATA_DIR", tmp_path)
+    monkeypatch.setenv("GITHUB_RUN_ID", "100")
+    monkeypatch.setenv("GITHUB_RUN_ATTEMPT", "1")
+    previous = {"a": {"RecordId": "a", "SourceKey": "M365", "ContentHash": "1"},
+                "b": {"RecordId": "b", "SourceKey": "M365", "ContentHash": "1"}}
+    current = pd.DataFrame([{"RecordId": "a", "SourceKey": "M365", "ContentHash": "2"},
+                            {"RecordId": "c", "SourceKey": "M365", "ContentHash": "1"}])
+    e.write_run_statistics(previous, current, [], "2026-01-01T00:00:00Z")
+    frame = pd.read_csv(tmp_path / "release-communications-statistics.csv", keep_default_na=False)
+    total = frame.loc[frame["Source"] == "ALL"].iloc[0]
+    assert total["InsertedRecords"] == 1
+    assert total["UpdatedRecords"] == 1
+    assert total["RemovedFromSnapshotRecords"] == 1
+    assert total["WithdrawnRecords"] == ""
+
+
+def test_partial_source_does_not_report_unverified_removals(tmp_path, monkeypatch):
+    import pandas as pd
+    import export_release_communications as e
+    monkeypatch.setattr(e, "METADATA_DIR", tmp_path)
+    monkeypatch.setenv("GITHUB_RUN_ID", "101")
+    previous = {"a": {"RecordId": "a", "SourceKey": "M365", "ContentHash": "1"},
+                "b": {"RecordId": "b", "SourceKey": "M365", "ContentHash": "1"}}
+    current = pd.DataFrame([{"RecordId": "a", "SourceKey": "M365", "ContentHash": "1"}])
+    e.write_run_statistics(previous, current, [{"SourceKey": "M365"}], "2026-01-01T00:00:00Z")
+    frame = pd.read_csv(tmp_path / "release-communications-statistics.csv", keep_default_na=False)
+    total = frame.loc[frame["Source"] == "ALL"].iloc[0]
+    assert total["RemovedFromSnapshotRecords"] == ""
+    assert total["UpdatedRecords"] == ""
+    assert total["RunStatus"] == "PARTIAL"
+    assert total["ReconciliationStatus"] == "INCOMPLETE_EXTRACTION"
