@@ -1005,19 +1005,26 @@ def write_run_statistics(previous, current, rejected, started_at):
         before = {k: v for k, v in previous.items() if source == "ALL" or v.get("SourceKey") == source}
         after = {k: v for k, v in new.items() if source == "ALL" or v.get("SourceKey") == source}
         common = before.keys() & after.keys()
+        rejected_count = sum(source == "ALL" or r.get("SourceKey") == source for r in rejected)
+        complete = rejected_count == 0
         changed = sum(str(before[k].get("ContentHash", "")) != str(after[k].get("ContentHash", "")) for k in common)
         rows.append({
             "RunId": run_id, "RunAttempt": attempt, "RunAtUtc": now,
-            "StartedAtUtc": started_at, "SnapshotDate": now[:10], "SchemaVersion": "1.0",
+            "StartedAtUtc": started_at, "SnapshotDate": now[:10], "SchemaVersion": "1.1",
+            "CompletedAtUtc": now, "Repository": os.getenv("GITHUB_REPOSITORY"),
+            "Dataset": "microsoft-release-communications",
+            "ExtractionComplete": complete,
+            "ReconciliationStatus": "SUCCESS" if complete else "INCOMPLETE_EXTRACTION",
             "Source": source, "PreviousRecords": len(before),
             "ExtractedUniqueRecords": len(after), "PublishedRecords": len(after),
-            "InsertedRecords": len(after.keys() - before.keys()),
-            "UpdatedRecords": changed, "UnchangedRecords": len(common) - changed,
-            "RemovedFromSnapshotRecords": len(before.keys() - after.keys()),
+            "InsertedRecords": len(after.keys() - before.keys()) if complete else None,
+            "UpdatedRecords": changed if complete else None,
+            "UnchangedRecords": len(common) - changed if complete else None,
+            "RemovedFromSnapshotRecords": len(before.keys() - after.keys()) if complete else None,
             "PreservedNonObservedRecords": 0, "WithdrawnRecords": "",
-            "RejectedRecords": sum(source == "ALL" or r.get("SourceKey") == source for r in rejected),
+            "RejectedRecords": rejected_count,
             "ExtractionErrors": 0,
-            "RunStatus": "OK",
+            "RunStatus": "OK" if complete else "PARTIAL",
         })
     frame = pd.DataFrame(rows)
     current_path = METADATA_DIR / "release-communications-statistics.csv"
@@ -1166,6 +1173,12 @@ def main() -> int:
                 **download_metadata,
             }
         )
+
+    # Do not publish a combined snapshot if an entire configured source is missing.
+    expected_sources = {source["source_key"] for source in sources_config["sources"]}
+    observed_sources = {record["SourceKey"] for record in accepted}
+    if expected_sources - observed_sources:
+        raise RuntimeError("No valid records for required sources: " + ", ".join(sorted(expected_sources - observed_sources)))
 
     combined_dataframe = write_csv(
         accepted,

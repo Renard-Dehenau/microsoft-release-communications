@@ -91,8 +91,11 @@ jobs:
           base = Path('data/metadata')
           with (base / 'release-communications-statistics.csv').open(encoding='utf-8', newline='') as f:
               total = next(r for r in csv.DictReader(f) if r['Source'] == 'ALL')
-          assert int(total['PublishedRecords']) == sum(int(total[k]) for k in ('InsertedRecords','UpdatedRecords','UnchangedRecords'))
-          assert int(total['PreviousRecords']) == sum(int(total[k]) for k in ('UpdatedRecords','UnchangedRecords','RemovedFromSnapshotRecords'))
+          if total['ReconciliationStatus'] == 'SUCCESS':
+              assert int(total['PublishedRecords']) == sum(int(total[k]) for k in ('InsertedRecords','UpdatedRecords','UnchangedRecords'))
+              assert int(total['PreviousRecords']) == sum(int(total[k]) for k in ('UpdatedRecords','UnchangedRecords','RemovedFromSnapshotRecords'))
+          else:
+              assert not total['RemovedFromSnapshotRecords']
           assert (base / 'release-communications-statistics-history.csv').is_file()
           PY
 
@@ -122,3 +125,14 @@ jobs:
             -m "Update Microsoft release communications"
 
           git push
+
+      - name: Record workflow outcome for historical SQL reporting
+        if: ${{ always() && !cancelled() }}
+        env:
+          EXPORT_JOB_STATUS: ${{ job.status }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          python3 scripts/record_workflow_run.py --dataset microsoft-release-communications --status "$EXPORT_JOB_STATUS" --metrics-file data/metadata/release-communications-statistics.csv
