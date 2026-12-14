@@ -990,6 +990,44 @@ def update_history(
     )
 
 
+def write_run_statistics(previous, current, rejected, started_at):
+    """Report observed snapshot deltas; missing records are not withdrawals."""
+    import os
+    import uuid
+
+    run_id = os.getenv("GITHUB_RUN_ID") or str(uuid.uuid4())
+    attempt = os.getenv("GITHUB_RUN_ATTEMPT", "1")
+    now = utc_string()
+    new = {str(r["RecordId"]): r for r in current.to_dict(orient="records")}
+    sources = sorted({str(r.get("SourceKey", "")) for r in list(previous.values()) + list(new.values()) + rejected} - {""})
+    rows = []
+    for source in ["ALL"] + sources:
+        before = {k: v for k, v in previous.items() if source == "ALL" or v.get("SourceKey") == source}
+        after = {k: v for k, v in new.items() if source == "ALL" or v.get("SourceKey") == source}
+        common = before.keys() & after.keys()
+        changed = sum(str(before[k].get("ContentHash", "")) != str(after[k].get("ContentHash", "")) for k in common)
+        rows.append({
+            "RunId": run_id, "RunAttempt": attempt, "RunAtUtc": now,
+            "StartedAtUtc": started_at, "SnapshotDate": now[:10], "SchemaVersion": "1.0",
+            "Source": source, "PreviousRecords": len(before),
+            "ExtractedUniqueRecords": len(after), "PublishedRecords": len(after),
+            "InsertedRecords": len(after.keys() - before.keys()),
+            "UpdatedRecords": changed, "UnchangedRecords": len(common) - changed,
+            "RemovedFromSnapshotRecords": len(before.keys() - after.keys()),
+            "PreservedNonObservedRecords": 0, "WithdrawnRecords": "",
+            "RejectedRecords": sum(source == "ALL" or r.get("SourceKey") == source for r in rejected),
+            "ExtractionErrors": 0,
+            "RunStatus": "OK",
+        })
+    frame = pd.DataFrame(rows)
+    current_path = METADATA_DIR / "release-communications-statistics.csv"
+    history_path = METADATA_DIR / "release-communications-statistics-history.csv"
+    previous_runs = pd.read_csv(history_path, dtype=str, keep_default_na=False) if history_path.exists() else pd.DataFrame()
+    if not previous_runs.empty:
+        previous_runs = previous_runs.loc[~((previous_runs["RunId"] == run_id) & (previous_runs["RunAttempt"] == attempt))]
+    frame.to_csv(current_path, index=False, encoding="utf-8", lineterminator="\n")
+    pd.concat([previous_runs, frame], ignore_index=True).to_csv(history_path, index=False, encoding="utf-8", lineterminator="\n")
+
 def main() -> int:
     ensure_directories()
 
@@ -1157,6 +1195,7 @@ def main() -> int:
     )
 
     update_history(combined_dataframe)
+    write_run_statistics(previous_records, combined_dataframe, rejected, started_at)
 
     pd.DataFrame(rejected).to_csv(
         REJECTED_OUTPUT,
