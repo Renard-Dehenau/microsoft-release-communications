@@ -8218,7 +8218,8 @@
       "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
       "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
       "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC"
       ],
       "platforms": [
         "Web"
@@ -8232,17 +8233,17 @@
         "Microsoft Viva",
         "Microsoft Copilot (Microsoft 365)"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": "2026-11",
       "created": "2026-11-17T18:36:41.9675735Z",
-      "status": "Launched",
-      "modified": "2026-12-09T00:44:05.5718634Z",
+      "status": "In development",
+      "modified": "2026-12-14T17:59:32.9219782Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         },
         {
           "ring": "Preview",
