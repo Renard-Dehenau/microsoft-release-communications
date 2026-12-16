@@ -2,6 +2,810 @@
   "@odata.context": "https://relcomms-prod-dagnegedescbeefs.b02.azurefd.net/api/v2/$metadata#M365",
   "value": [
     {
+      "id": 583100,
+      "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+      "description": "<p>Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft 365 admin center",
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Copilot Studio",
+        "Microsoft Agent 365"
+      ],
+      "generalAvailabilityDate": "2027-04",
+      "previewAvailabilityDate": "2027-02",
+      "created": "2026-12-16T00:25:33.5570565Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:25:33.5570565Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "April"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 583101,
+      "title": "SharePoint: Prompt Gallery in Copilot",
+      "description": "<p>The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs.</p>\n<p>Users can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then explore prompts across categories such as Create, Edit, Organize, Automate, Find, and Analyze.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2026-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:15:09.4662492Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:15:09.4662492Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 576304,
+      "title": "Dynamics 365 Contact Center: Human assist ",
+      "description": "<p>Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution guidance, and recommended actions directly within the representative experience.<br>\nRepresentatives can review and modify suggestions before acting, helping them resolve customer needs efficiently while maintaining control of the interaction.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Contact Center"
+      ],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": "2026-11",
+      "created": "2026-12-16T00:12:24.1859037Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:12:24.1859037Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "November"
+        }
+      ]
+    },
+    {
+      "id": 579904,
+      "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+      "description": "<p>Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": "2026-11",
+      "created": "2026-12-16T00:11:17.0056209Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:11:17.0056209Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "November"
+        }
+      ]
+    },
+    {
+      "id": 579908,
+      "title": "Power Automate: Built-in Power Automate credential vault",
+      "description": "<p>Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizations can continue using existing integrations such as Azure Key Vault and CyberArk.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Power Automate"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2026-01",
+      "created": "2026-12-16T00:11:06.3556109Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:11:06.3556109Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 579909,
+      "title": "Power Automate: Remote monitoring and controlling of unattended machine runs",
+      "description": "<p>Power Automate will enable users to remotely monitor and control unattended desktop flow runs directly from Power Automate. Users can view the live execution of a desktop flow and remotely interact with the machine when needed, making it easier to troubleshoot issues and manage unattended automations without requiring direct access to the machine.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Power Automate"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-16T00:10:56.8263136Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:10:56.8263136Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 580463,
+      "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
+      "description": "<p>Customer-managed key (CMK) for Microsoft Dataverse and Power Platform environments will be supported in sovereign clouds. Admins in these clouds can encrypt environment data with their own key, stored in Azure Key Vault, and keep control of key lifecycle operations, including rotation and revocation.</p>",
+      "cloudInstances": [
+        "GCC",
+        "DoD"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Dataverse"
+      ],
+      "generalAvailabilityDate": "2027-06",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-16T00:09:07.8797609Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:09:07.8797609Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "June"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 580467,
+      "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+      "description": "<p>Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their security policies and organizational requirements.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Customer Insights - Data"
+      ],
+      "generalAvailabilityDate": "2027-02",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:08:57.8507905Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:08:57.8507905Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 580469,
+      "title": "Dynamics 365 Customer Insights: Make a copy of a Customer Insights - Data environment",
+      "description": "<p>Dynamics 365 Customer Insights - Data introduces application lifecycle management capabilities that enable administrators to copy an existing Customer Insights - Data environment, and edit data sources to keep development, pre-production and production environment configurations aligned while allowing each to use their own appropriate data sources.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Customer Insights - Data"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:05:39.5015647Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:05:39.5015647Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 580471,
+      "title": "Dynamics 365 Customer Insights: Compare configurations across Customer Insights - Data environments",
+      "description": "<p>Dynamics 365 Customer Insights - Data introduces a configuration comparison report that enables administrators to identify differences between two Customer Insights - Data instances. The report provides a clear view of configuration differences, helping organizations understand and manage consistency across environments.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Customer Insights - Data"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:05:28.4508893Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:05:28.4508893Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        }
+      ]
+    },
+    {
+      "id": 581738,
+      "title": "Planner: Manual task dependencies for unified plans",
+      "description": "<p>Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start, Start-to-Start, Start-to-Finish, and Finish-to-Finish, and visualize dependencies in the Timeline view. In this initial release, task dates do not automatically shift when predecessor dates change. Planner will identify and highlight tasks that violate their dependency relationships, helping users understand where changes to one task may affect related work. Planner will also prevent invalid relationships such as circular dependencies and unsupported dependencies between summary and child tasks. Automatic date shifting and additional scheduling capabilities will come in a future update.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Planner"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:03:58.0572041Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:03:58.0572041Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 581894,
+      "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account ",
+      "description": "<p>Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications  to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users.</p>\n<p>By using identity‑based role assignment and full auditing of agent‑driven actions, organizations can enforce security and compliance policies across both human users and AI agents while maintaining traceability of data access and changes within Dataverse environments.</p>",
+      "cloudInstances": [
+        "GCC",
+        "GCC High",
+        "DoD"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [
+        "https://learn.microsoft.com/en-us/power-platform/admin/create-users#agent-users-preview"
+      ],
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Dataverse"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2026-01",
+      "created": "2026-12-16T00:03:35.6758862Z",
+      "status": "Launched",
+      "modified": "2026-12-16T00:03:35.6758862Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 582055,
+      "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+      "description": "<p>Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the intent using natural-language playbooks as follows: \"If a premium customer waits for more than three minutes and no senior agents are available, increase their priority and offer a callback.\" Conversation orchestration then handles how it's run in real time.</p>\n<p>You can configure playbooks per scenario through guided templates that keep instructions focused and reliable. Built-in validation catches conflicts before anything goes live, so that you confidently publish changes without needing to test every edge case manually.</p>\n<p>The key capabilities are as follows:</p>\n<ul>\n<li><p><strong>Dynamic priority escalation</strong>: In traditional systems, conversation priority is typically set once, at entry, and never revisited. This means a customer who has been waiting for 10 minutes competes for the same expert as another customer who has just arrived, and a conversation that’s transferred mid-journey resets to whatever the new queue's default priority is. Dynamic priority escalation fixes this by continuously re-evaluating priority as the conversation progresses. You define the conditions such as wait time thresholds, queue transfers, customer tier, or other context and conversation orchestration adjusts priority automatically throughout the conversation lifecycle. High-value or long-waiting customers move forward without anyone watching the queue manually.</p>\n</li>\n<li><p><strong>Overflow handling across multiple conditions</strong>: Conversation orchestration supports a broader set of business triggered overflow conditions, allowing organizations to respond intelligently as queue conditions change. Administrators can define actions when a queue is outside operating hours, when all representatives in a queue are signed out or unavailable, when queue wait time exceeds a defined threshold, or when the number of waiting conversations surpasses a specified limit. Depending on the situation, orchestration can automatically offer callbacks, route conversations to alternate queues, expand assignment eligibility, notify supervisors, or deliver contextual customer messages. This ensures customers are never left waiting without a defined path forward. Admins can also configure overflow handling for direct inward dial calls now, when reps are not available or don't accept the calls.</p>\n</li>\n<li><p><strong>Assign to a previously engaged or preferred representative</strong>: Customers often need to repeat information when they are connected to a new representative for every interaction. Conversation orchestration helps maintain continuity by reconnecting customers with previously engaged or preferred representatives whenever possible. Assignment decisions take into account historical interactions, queue membership alignment, representative availability, and workload capacity. For asynchronous conversations, organizations can choose to honor representative presence status and active conversation limits before reconnecting customers, ensuring returning conversations are assigned only when the preferred representative has capacity to engage. When the preferred or previously engaged representative is unavailable, conversations seamlessly fall back to the next best qualified representative. This reduces customer effort, improves resolution efficiency, and delivers a more personalized support experience.</p>\n</li>\n<li><p><strong>Bullseye routing</strong>: Finding the right representative often requires balancing expertise with response times. Bullseye routing enables organizations to gradually expand the pool of eligible representatives when a conversation isn't assigned within a defined timeframe. Administrators can define progressive routing rings that begin with the most qualified representatives and then expand to broader groups based on skills, proficiency levels, teams, or other business criteria. This approach maximizes the likelihood of connecting customers with the best-qualified representative while ensuring conversations don't wait indefinitely for a specific resource.</p>\n</li>\n</ul>\n<p>These capabilities are the first in a broad and growing set of orchestration scenarios that conversation orchestration will support across the full conversation lifecycle, spanning overflow management, priority handling, assignment strategies, in-conversation messaging, and escalation. Each new capability builds on the same natural-language playbook foundation, so organizations can adopt new scenarios without rebuilding what they have already configured.</p>",
+      "cloudInstances": [
+        "GCC"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [
+        "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-conversation-orchestration"
+      ],
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Contact Center"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:03:16.7553536Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:03:16.7553536Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 583068,
+      "title": "Outlook: Status bar in Outlook for Windows and web ",
+      "description": "<p>Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level—all without leaving your inbox.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Outlook"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-16T00:02:55.5693007Z",
+      "status": "In development",
+      "modified": "2026-12-16T00:02:55.5693007Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 583088,
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "cloudInstances": [
+        "DoD"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-02",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 582982,
+      "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+      "description": "<p>Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive meeting conversations.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Teams"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        }
+      ]
+    },
+    {
+      "id": 582729,
+      "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+      "description": "<p>Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "OneDrive",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 582258,
+      "title": "Dynamics 365 Finance: Multi-ledgers",
+      "description": "<p>This feature will enable organizations to maintain up to two active parallel ledgers alongside a legal entity’s primary ledger. Each parallel ledger will provide a separate accounting view, configured with a currency, fiscal calendar, chart of accounts, and accounting convention.</p>\n<p>In this release, parallel ledgers support multi-ledger cost accounting, enabling separate inventory valuations using a parallel ledger’s currency and costing method. Initial scope focuses on distribution scenarios.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "generalAvailabilityDate": "2027-11",
+      "previewAvailabilityDate": "2027-05",
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "November"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "May"
+        }
+      ]
+    },
+    {
+      "id": 582256,
+      "title": "Dynamics 365 Finance: Ledger posting rules",
+      "description": "<p>Ledger posting rules centralize posting-account configuration in rule sets organized by chart of accounts. Each rule set determines the main accounts used for supported document types. Ledger assignments let you schedule when a rule set takes effect. Migration tools help you reuse eligible posting-profile configurations, while an inquiry page lets you review and inspect the rules.</p>\n<p>In this preview, ledger posting rules work only with the new financial journal and cover customer invoices, customer credit notes, customer debit notes, tax and selected accounts for automatic transactions.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "generalAvailabilityDate": "2027-11",
+      "previewAvailabilityDate": "2027-05",
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "November"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "May"
+        }
+      ]
+    },
+    {
+      "id": 581775,
+      "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
+      "description": "<p>Faster, more scalable prospect to cash with dual-write async</p>\n<p>Sales and operations teams can now run the prospect-to-cash process between Dynamics 365 Sales and Dynamics 365 Supply Chain Management with dual-write async. Quotations, orders and invoices sync in the background, so users no longer wait on the other application and a delay on one side doesn't interrupt work on the other.</p>\n<p>Customers get a faster, more resilient connection between their CRM and ERP, built on the dual-write setup they already use.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        }
+      ]
+    },
+    {
+      "id": 581774,
+      "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
+      "description": "<p>**Advanced Backorder Management **makes backorders a fully managed process in Dynamics 365 Supply Chain Management. You decide how unfulfilled sales orders are handled, manage delivery dates as supply changes, and customers are kept informed.</p>\n<p>**What's new **-<br>\nSet backorder policies once, and every sales order follows them. Define how unfulfilled quantities are handled with backorder policies -</p>\n<ol>\n<li>Allow backorders: keep the remaining quantity open until supply arrives.</li>\n<li>Allow backorders with time fence:hold the remaining quantity for a set number of days, then cancel it automatically if it can't be fulfilled in that window.</li>\n<li>No backorders: ship what's available and cancel the rest (\"fill or kill\").</li>\n</ol>\n<p>You can set policies at the global, customer and product level. The most specific setting applies. For example, a distributor can backorder spare parts but cancel the unfilled quantity on perishable items for the same customer.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 580453,
+      "title": "Power Apps: Use the modern Attachments control in production canvas apps",
+      "description": "<p>The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Mobile",
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [
+        "https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-attachments"
+      ],
+      "products": [
+        "Power Apps"
+      ],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
+    {
+      "id": 579900,
+      "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+      "description": "<p>Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals progress.</p>\n<p>Public preview is planned for mid-December 2026 for Dynamics 365 Sales customers. Record creation, updates, and deletion are off by default and must be explicitly enabled by an administrator for the environment. Actions respect the seller's existing CRM permissions.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-06",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-15T00:07:57.6842096Z",
+      "status": "In development",
+      "modified": "2026-12-15T00:07:57.6842096Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "June"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
       "id": 583104,
       "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
       "description": "<p>Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine.</p>",
@@ -38,11 +842,15 @@
       "title": "Microsoft Teams: Refresh your deck without resharing",
       "description": "<p>Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you’re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it.</p>",
       "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD"
       ],
       "platforms": [
         "Desktop",
-        "Mac"
+        "Mac",
+        "Web"
       ],
       "releaseRings": [
         "General Availability"
@@ -55,7 +863,7 @@
       "previewAvailabilityDate": null,
       "created": "2026-12-11T23:02:19.0892624Z",
       "status": "In development",
-      "modified": "2026-12-11T23:02:19.0892624Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -145,17 +953,17 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2027-02",
+      "generalAvailabilityDate": "2027-03",
       "previewAvailabilityDate": "2027-01",
       "created": "2026-12-11T23:02:19.0892624Z",
       "status": "In development",
-      "modified": "2026-12-11T23:02:19.0892624Z",
+      "modified": "2026-12-16T00:09:13.6978488Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "February"
+          "month": "March"
         },
         {
           "ring": "Preview",
@@ -1818,17 +2626,17 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-02",
       "previewAvailabilityDate": "2027-01",
       "created": "2026-12-04T00:17:04.1888408Z",
       "status": "In development",
-      "modified": "2026-12-04T00:17:04.1888408Z",
+      "modified": "2026-12-16T00:03:07.6511709Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "February"
         },
         {
           "ring": "Preview",
@@ -2005,7 +2813,10 @@
       "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
       "description": "<p>Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to continue consuming paused content. When you're ready, resume sharing from the sharing toolbar.</p>",
       "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD"
       ],
       "platforms": [
         "Desktop",
@@ -2024,7 +2835,7 @@
       "previewAvailabilityDate": "2027-01",
       "created": "2026-12-02T23:58:27.0801360Z",
       "status": "In development",
-      "modified": "2026-12-11T00:04:54.7990673Z",
+      "modified": "2026-12-15T00:20:34.4301519Z",
       "locale": null,
       "availabilities": [
         {
@@ -3464,8 +4275,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-11-30T23:56:15.5336886Z",
-      "status": "In development",
-      "modified": "2026-11-30T23:56:15.5336886Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:04:06.9809827Z",
       "locale": null,
       "availabilities": [
         {
@@ -5585,8 +6396,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-11-19T00:35:27.2498073Z",
-      "status": "In development",
-      "modified": "2026-11-19T00:35:27.2498073Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:11:24.4706041Z",
       "locale": null,
       "availabilities": [
         {
@@ -6911,8 +7722,8 @@
     },
     {
       "id": 579195,
-      "title": "Microsoft Purview: Information Protection - Improved sensitive information types",
-      "description": "<p>Improved Microsoft out-of-the-box sensitive information types (SITs) to identify sensitive data more precisely and reliably.</p>",
+      "title": "Microsoft Purview: Improved Microsoft Purview built-in classifiers",
+      "description": "<p>Improved Microsoft built-in classifiers to identify sensitive data more precisely and reliably. These improvements will be on an ongoing basis.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -6927,20 +7738,15 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2027-03",
-      "previewAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
       "created": "2026-11-17T19:05:12.3693782Z",
       "status": "In development",
-      "modified": "2026-11-17T19:05:12.3693782Z",
+      "modified": "2026-12-15T00:25:19.9380864Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2027,
-          "month": "March"
-        },
-        {
-          "ring": "Preview",
           "year": 2027,
           "month": "January"
         }
@@ -8353,8 +9159,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": "2026-10",
       "created": "2026-11-17T18:36:41.9675735Z",
-      "status": "In development",
-      "modified": "2026-11-17T18:36:41.9675735Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:12:30.9783475Z",
       "locale": null,
       "availabilities": [
         {
@@ -8494,8 +9300,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-11-13T23:01:18.5506294Z",
-      "status": "In development",
-      "modified": "2026-11-13T23:01:18.5506294Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:10:48.0149907Z",
       "locale": null,
       "availabilities": [
         {
@@ -12843,17 +13649,17 @@
       "products": [
         "Microsoft Teams"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-02",
       "previewAvailabilityDate": null,
       "created": "2026-10-30T22:08:34.1700333Z",
       "status": "In development",
-      "modified": "2026-11-03T00:14:11.2188096Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "February"
         }
       ]
     },
@@ -16734,17 +17540,17 @@
       "products": [
         "Outlook"
       ],
-      "generalAvailabilityDate": "2026-11",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-10-22T22:58:40.9391102Z",
       "status": "In development",
-      "modified": "2026-10-22T22:58:40.9391102Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "November"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -17539,17 +18345,17 @@
       "products": [
         "Microsoft Viva"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-10-21T23:02:10.3273945Z",
-      "status": "In development",
-      "modified": "2026-10-21T23:02:10.3273945Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:11:29.5484711Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2027,
-          "month": "January"
+          "year": 2026,
+          "month": "December"
         }
       ]
     },
@@ -18916,8 +19722,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-10-19T23:15:15.8881660Z",
-      "status": "In development",
-      "modified": "2026-10-21T23:02:10.3273945Z",
+      "status": "Rolling out",
+      "modified": "2026-12-16T00:24:35.9111885Z",
       "locale": null,
       "availabilities": [
         {
@@ -27259,8 +28065,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-10-06T22:56:31.0532139Z",
-      "status": "Rolling out",
-      "modified": "2026-11-03T00:14:11.2188096Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -27611,8 +28417,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-10-05T23:03:05.0409869Z",
-      "status": "In development",
-      "modified": "2026-10-05T23:03:05.0409869Z",
+      "status": "Rolling out",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -27996,17 +28802,17 @@
       "products": [
         "Microsoft Copilot (Microsoft 365)"
       ],
-      "generalAvailabilityDate": "2026-11",
+      "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": "2026-09",
       "created": "2026-10-02T22:01:21.5170479Z",
-      "status": "In development",
-      "modified": "2026-10-02T22:01:21.5170479Z",
+      "status": "Launched",
+      "modified": "2026-12-16T00:18:55.0415161Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2026,
-          "month": "November"
+          "month": "December"
         },
         {
           "ring": "Preview",
@@ -34025,17 +34831,17 @@
       "products": [
         "Microsoft Copilot (Microsoft 365)"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-09-10T23:01:27.0305106Z",
       "status": "In development",
-      "modified": "2026-11-17T00:31:56.0920664Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -34653,8 +35459,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-09-03T22:50:06.6790063Z",
-      "status": "Rolling out",
-      "modified": "2026-10-09T22:04:35.4607568Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -35600,7 +36406,7 @@
     {
       "id": 569929,
       "title": "Planner: Connected Plans",
-      "description": "Connected Plans let teams link related plans together to organize work across projects and initiatives. Navigate between connected plans and make related work easier to find and manage.",
+      "description": "<p>Connected Plans let teams link related plans together to organize work across projects and initiatives. Navigate between connected plans and make related work easier to find and manage.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -35618,8 +36424,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": null,
       "created": "2026-08-25T23:13:41.9149089Z",
-      "status": "In development",
-      "modified": "2026-08-25T23:13:41.9149089Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -36427,8 +37233,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": null,
       "created": "2026-08-17T22:52:47.6278829Z",
-      "status": "Rolling out",
-      "modified": "2026-09-16T22:57:03.3982718Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -37623,8 +38429,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": null,
       "created": "2026-08-04T22:45:42.5590566Z",
-      "status": "Rolling out",
-      "modified": "2026-09-21T23:04:49.2517543Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -37959,8 +38765,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": null,
       "created": "2026-08-03T22:55:03.8288782Z",
-      "status": "Rolling out",
-      "modified": "2026-09-10T23:01:27.0305106Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -38193,22 +38999,22 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2027-02",
-      "previewAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
       "created": "2026-07-28T22:43:45.1902826Z",
       "status": "In development",
-      "modified": "2026-10-12T23:01:05.1232604Z",
+      "modified": "2026-12-16T00:19:05.9902949Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "February"
+          "month": "March"
         },
         {
           "ring": "Preview",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -38332,8 +39138,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": "2026-08",
       "created": "2026-07-28T22:43:45.1902826Z",
-      "status": "Rolling out",
-      "modified": "2026-11-06T23:04:41.4945010Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -39195,7 +40001,7 @@
     {
       "id": 567467,
       "title": "Microsoft Teams: Expand presenter visibility in 'Manage what attendees see' for Teams events",
-      "description": "Users will now be able to resize and expand the presenter panel in 'Manage what attendees see' options for Teams events. This feature helps make it easier to view, manage, and switch between presenters during events.",
+      "description": "<p>Users will now be able to resize and expand the presenter panel in 'Manage what attendees see' options for Teams events. This feature helps make it easier to view, manage, and switch between presenters during events.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -39219,8 +40025,8 @@
       "generalAvailabilityDate": "2026-08",
       "previewAvailabilityDate": null,
       "created": "2026-07-14T22:41:38.6349466Z",
-      "status": "Rolling out",
-      "modified": "2026-08-14T21:56:10.4305311Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -40892,8 +41698,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-06-29T23:02:39.0286478Z",
-      "status": "Rolling out",
-      "modified": "2026-10-19T23:15:15.8881660Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -43663,17 +44469,17 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-04",
       "previewAvailabilityDate": null,
       "created": "2026-05-27T23:15:50.9620805Z",
       "status": "In development",
-      "modified": "2026-09-18T22:00:04.2303666Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "April"
         }
       ]
     },
@@ -43902,17 +44708,17 @@
       "products": [
         "Microsoft Purview"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-04",
       "previewAvailabilityDate": null,
       "created": "2026-05-26T22:45:59.5354599Z",
       "status": "In development",
-      "modified": "2026-09-14T23:03:47.0467108Z",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "April"
         }
       ]
     },
@@ -43937,8 +44743,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": "2026-07",
       "created": "2026-05-26T22:45:59.5354599Z",
-      "status": "Rolling out",
-      "modified": "2026-11-25T00:10:31.2044111Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -44902,8 +45708,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-05-13T23:00:44.9736901Z",
-      "status": "Rolling out",
-      "modified": "2026-10-19T23:15:15.8881660Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -47772,8 +48578,8 @@
     },
     {
       "id": 560541,
-      "title": "SharePoint: Governance Reviews Dashboard for Site Owners",
-      "description": "<p>Site owners have a critical role to play in ensuring accuracy of site information, including the site's necessity, its owners, members, permissions, and sharing settings. We’re introducing the Governance Reviews Dashboard in Private Preview, a centralized view where site owners can see all pending site governance reviews (inactivity, ownership, attestation) across the sites they own.<br>\nThe dashboard shows required actions, due timelines, and site enforcement status and allows site owners to take action directly from one place. Combined with consolidated policy notifications, it replaces multiple emails with a single, actionable governance surface.</p>",
+      "title": "SharePoint: Governance Hub for Site Owners",
+      "description": "<p>Site owners have a critical role to play in ensuring accuracy of site information, including the site's necessity, its owners, members, permissions, and sharing settings. We’re introducing the Governance Hub in Private Preview, a centralized view where site owners can see all pending site governance reviews (inactivity, ownership, attestation) across the sites they own.<br>\nThe dashboard shows required actions, due timelines, and site enforcement status and allows site owners to take action directly from one place. Combined with consolidated policy notifications, it replaces multiple emails with a single, actionable governance surface.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -47788,17 +48594,17 @@
       "products": [
         "SharePoint"
       ],
-      "generalAvailabilityDate": "2026-11",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-04-21T23:00:01.7242013Z",
       "status": "In development",
-      "modified": "2026-10-09T22:04:35.4607568Z",
+      "modified": "2026-12-16T00:24:26.4116012Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "November"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -48655,7 +49461,7 @@
     {
       "id": 560320,
       "title": "Microsoft Teams: Breakout rooms up to 1,000 Attendees in Teams meetings",
-      "description": "Organizers can now use breakout rooms in Teams meetings with up to 1,000 attendees, enabling more interactive sessions, smaller group discussions, and improved audience engagement without compromising scale or performance.",
+      "description": "<p>Organizers can now use breakout rooms in Teams meetings with up to 1,000 attendees, enabling more interactive sessions, smaller group discussions, and improved audience engagement without compromising scale or performance.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -48677,8 +49483,8 @@
       "generalAvailabilityDate": "2026-07",
       "previewAvailabilityDate": null,
       "created": "2026-04-15T22:45:13.5773004Z",
-      "status": "Rolling out",
-      "modified": "2026-07-17T22:12:56.6746119Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -48710,8 +49516,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-04-15T22:45:13.5773004Z",
-      "status": "Rolling out",
-      "modified": "2026-10-21T23:02:10.3273945Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -55491,7 +56297,7 @@
     {
       "id": 557180,
       "title": "Microsoft Teams: Consecutive interpretation in Interpreter",
-      "description": "Consecutive interpretation enables turn-based interpretation for everyone in the meeting. Interpretation happens after each speaker finishes talking, creating a turn-based flow that supports interactive discussions across two languages. ",
+      "description": "<p>Consecutive interpretation enables turn-based interpretation for everyone in the meeting. Interpretation happens after each speaker finishes talking, creating a turn-based flow that supports interactive discussions across two languages.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -55513,8 +56319,8 @@
       "generalAvailabilityDate": "2026-05",
       "previewAvailabilityDate": null,
       "created": "2026-02-13T00:15:26.3942495Z",
-      "status": "Rolling out",
-      "modified": "2026-05-01T21:45:13.8831317Z",
+      "status": "Launched",
+      "modified": "2026-12-16T00:24:48.4539391Z",
       "locale": null,
       "availabilities": [
         {
@@ -59613,8 +60419,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": null,
       "created": "2026-01-08T00:15:46.7020169Z",
-      "status": "Rolling out",
-      "modified": "2026-11-20T23:20:27.8711754Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -75907,7 +76713,7 @@
     },
     {
       "id": 489232,
-      "title": "Microsoft Edge: Adding support for viewing Sensitivity labels applied to a Microsoft Information Protection (MIP) Protected PDF ",
+      "title": "Microsoft Edge: v.159 - Adding support for viewing Sensitivity labels applied to a Microsoft Information Protection (MIP) Protected PDF ",
       "description": "<p>Enterprise customers can view sensitivity labels applied to MIP protected PDF to be well informed of the data classification to enable them to handle such sensitive documents. This change will be available in the new PDF viewer on Microsoft Edge.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
@@ -75925,8 +76731,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2025-04-14T23:15:33.0000000Z",
-      "status": "In development",
-      "modified": "2026-12-04T23:11:33.1607628Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
@@ -79268,7 +80074,7 @@
     {
       "id": 472031,
       "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
-      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed. #copilotcontrolsystem</p>",
+      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed.<br>\nNote: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.<br>\n#copilotcontrolsystem</p>",
       "cloudInstances": [
         "GCC",
         "GCC High",
@@ -79287,8 +80093,8 @@
       "generalAvailabilityDate": "2027-09",
       "previewAvailabilityDate": null,
       "created": "2024-12-20T00:00:02.0000000Z",
-      "status": "In development",
-      "modified": "2026-09-09T22:36:54.1884020Z",
+      "status": "Cancelled",
+      "modified": "2026-12-16T00:24:58.7052796Z",
       "locale": null,
       "availabilities": [
         {
@@ -82738,8 +83544,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": null,
       "created": "2024-03-14T00:15:09.0000000Z",
-      "status": "In development",
-      "modified": "2026-09-28T22:58:08.5520989Z",
+      "status": "Launched",
+      "modified": "2026-12-15T00:07:57.6842096Z",
       "locale": null,
       "availabilities": [
         {
