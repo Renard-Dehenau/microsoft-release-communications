@@ -2,6 +2,186 @@
   "@odata.context": "https://relcomms-prod-dagnegedescbeefs.b02.azurefd.net/api/v2/$metadata#M365",
   "value": [
     {
+      "id": 583238,
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-02",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-17T00:15:34.7843453Z",
+      "status": "In development",
+      "modified": "2026-12-17T00:15:34.7843453Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 577843,
+      "title": "Dynamics 365 Supply Chain Management: Unified Pricing Management: Set prices per price unit for low-value items",
+      "description": "<p>Businesses that sell small, low-value items, such as fasteners, electronic components or packaging, can maintain prices more easily and accurately, without rounding problems from tiny per-unit prices.</p>\n<p>With this feature, Unified Pricing Management supports price units, so you can set a price per batch of units instead of per single unit. For example, you can price an item per 100 or 1,000 units. Unified Pricing Management then calculates the correct line amount from the order quantity.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-17T00:02:05.2154298Z",
+      "status": "In development",
+      "modified": "2026-12-17T00:02:05.2154298Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 577845,
+      "title": "Products Dynamics 365 Supply Chain Management: Unified Pricing Management: Attribute-based margin thresholds and tiers for approvals and reporting",
+      "description": "<p>Pricing managers can set margin controls that match how the business actually sells, instead of one threshold for everything. Each product, channel and customer gets the right margin guardrail.</p>\n<p>With this feature, pricing managers can define margin thresholds based on price attributes such as product category, product attributes, channel and customer group. Each threshold can include three margin tiers: floor, target and ceiling. The tiers drive approvals for price overrides and manual discounts that fall below the allowed margin. They also support margin reporting, so teams can see where prices sit against target.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Supply Chain Management"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-17T00:01:57.2165938Z",
+      "status": "In development",
+      "modified": "2026-12-17T00:01:57.2165938Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 581729,
+      "title": "Dynamics 365 Commerce: Enterprise-Grade Infrastructure Readiness for Dynamics 365 Commerce MCP Server",
+      "description": "<p>This feature establishes enterprise platform readiness for Dynamics 365 Commerce MCP Server through two core capabilities:</p>\n<p><strong>Availability of per-CSU MCP</strong>: Each Commerce Scale Unit (CSU) exposes a Commerce MCP endpoint; enabling agent-ready access to the mapped stores/channels.</p>\n<p><strong>Extensibility pattern for Commerce MCP</strong>: Allows you to add** custom tools **so agentic workflows can support business-specific scenarios.</p>\n<p>This model keeps existing Commerce Engine API callers (storefront, POS, and partner integrations) unchanged, while Commerce Data Exchange continues synchronization with Dynamics 365 F&amp;O HQ.</p>\n<p>The outcome is a secure, scalable, and operable foundation for enterprise agentic commerce scenarios.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Commerce"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-01",
+      "created": "2026-12-17T00:00:59.1504304Z",
+      "status": "In development",
+      "modified": "2026-12-17T00:00:59.1504304Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 580466,
+      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+      "description": "<p>Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Finance and Operations cross-app"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": "2026-11",
+      "created": "2026-12-17T00:01:09.0855898Z",
+      "status": "In development",
+      "modified": "2026-12-17T00:01:09.0855898Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "November"
+        }
+      ]
+    },
+    {
       "id": 583100,
       "title": "Microsoft Agent 365: FinOps - Agent value metrics",
       "description": "<p>Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.</p>",
@@ -990,17 +1170,17 @@
         "Work IQ",
         "Microsoft Copilot (Microsoft 365)"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-12-11T23:02:19.0892624Z",
       "status": "In development",
-      "modified": "2026-12-11T23:02:19.0892624Z",
+      "modified": "2026-12-17T00:01:35.1867709Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -5785,7 +5965,7 @@
     {
       "id": 581866,
       "title": "Planner: Tab support for shared and private channels in Microsoft Teams in GCC, GCC-H and DoD",
-      "description": "<p>Now you can add Microsoft Planner as a tab in shared and private channels in Microsoft Teams, which allows to create and manage tasks directly within the channel.</p>",
+      "description": "<p>We are not releasing this feature at this time. We apologize for any inconvenience this may cause. Now you can add Microsoft Planner as a tab in shared and private channels in Microsoft Teams, which allows to create and manage tasks directly within the channel.</p>",
       "cloudInstances": [
         "GCC",
         "GCC High",
@@ -5807,8 +5987,8 @@
       "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-11-20T23:20:27.8711754Z",
-      "status": "In development",
-      "modified": "2026-11-20T23:20:27.8711754Z",
+      "status": "Cancelled",
+      "modified": "2026-12-17T00:00:34.9020347Z",
       "locale": null,
       "availabilities": [
         {
@@ -6324,10 +6504,10 @@
         "Microsoft Teams"
       ],
       "generalAvailabilityDate": "2027-02",
-      "previewAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": "2027-01",
       "created": "2026-11-19T21:30:10.3593293Z",
       "status": "In development",
-      "modified": "2026-12-09T00:12:07.6508070Z",
+      "modified": "2026-12-17T00:01:25.0515387Z",
       "locale": null,
       "availabilities": [
         {
@@ -6337,8 +6517,8 @@
         },
         {
           "ring": "Preview",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
@@ -11263,21 +11443,27 @@
         "Web"
       ],
       "releaseRings": [
-        "General Availability"
+        "General Availability",
+        "Preview"
       ],
       "moreInfoUrls": [],
       "products": [
         "Work IQ"
       ],
-      "generalAvailabilityDate": "2026-12",
-      "previewAvailabilityDate": null,
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": "2026-12",
       "created": "2026-11-05T23:59:28.9983591Z",
       "status": "In development",
-      "modified": "2026-11-05T23:59:28.9983591Z",
+      "modified": "2026-12-17T00:01:42.4833037Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        },
+        {
+          "ring": "Preview",
           "year": 2026,
           "month": "December"
         }
@@ -13235,17 +13421,17 @@
       "products": [
         "Microsoft Teams"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-03",
       "previewAvailabilityDate": null,
       "created": "2026-11-04T00:02:09.0247841Z",
       "status": "In development",
-      "modified": "2026-11-17T18:36:41.9675735Z",
+      "modified": "2026-12-17T00:04:06.4717467Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "March"
         }
       ]
     },
@@ -19368,17 +19554,17 @@
       "products": [
         "Microsoft Teams"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-02",
       "previewAvailabilityDate": "2027-01",
       "created": "2026-10-19T23:15:15.8881660Z",
       "status": "In development",
-      "modified": "2026-11-30T23:56:15.5336886Z",
+      "modified": "2026-12-17T00:02:14.9991993Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "February"
         },
         {
           "ring": "Preview",
@@ -27722,17 +27908,17 @@
       "products": [
         "Microsoft Teams"
       ],
-      "generalAvailabilityDate": "2027-01",
+      "generalAvailabilityDate": "2027-02",
       "previewAvailabilityDate": null,
       "created": "2026-10-08T23:04:12.0385154Z",
       "status": "In development",
-      "modified": "2026-11-17T00:31:56.0920664Z",
+      "modified": "2026-12-17T00:03:57.2560129Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "February"
         }
       ]
     },
@@ -37073,7 +37259,7 @@
     {
       "id": 569431,
       "title": "Outlook: Change the organizer of a meeting",
-      "description": "Transfer ownership of a meeting or recurring meeting series to another person in your organization. The new organizer must accept the transfer before it is completed. This helps maintain continuity for long-running meetings while preserving the existing event for attendees. Available in Outlook for Windows and web and Teams calendar.",
+      "description": "<p>Transfer ownership of a meeting or recurring meeting series to another person in your organization. The new organizer must accept the transfer before it is completed. This helps maintain continuity for long-running meetings while preserving the existing event for attendees. Available in Outlook for Windows and web and Teams calendar.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -37094,8 +37280,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": null,
       "created": "2026-08-17T22:52:47.6278829Z",
-      "status": "In development",
-      "modified": "2026-08-17T22:52:47.6278829Z",
+      "status": "Rolling out",
+      "modified": "2026-12-17T00:04:13.0539029Z",
       "locale": null,
       "availabilities": [
         {
@@ -37867,7 +38053,7 @@
     {
       "id": 569020,
       "title": "OneDrive: Anchored comments in the PDF viewer",
-      "description": "Microsoft is adding anchored comments to the PDF viewer in OneDrive and SharePoint on the web. Users can attach a comment to a specific spot on a page, to selected text, and collaborate through replies and @mentions — bringing PDF review to parity with commenting in Office documents. This feature will be on by default and requires no admin action.",
+      "description": "<p>Microsoft is adding anchored comments to the PDF viewer in OneDrive and SharePoint on the web. Users can attach a comment to a specific spot on a page, to selected text, and collaborate through replies and @mentions — bringing PDF review to parity with commenting in Office documents. This feature will be on by default and requires no admin action.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -37878,8 +38064,7 @@
         "Web"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -37889,8 +38074,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-08-07T21:45:15.0624842Z",
-      "status": "In development",
-      "modified": "2026-08-07T21:45:15.0624842Z",
+      "status": "Launched",
+      "modified": "2026-12-16T17:17:08.1370032Z",
       "locale": null,
       "availabilities": [
         {
@@ -38596,8 +38781,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": null,
       "created": "2026-08-04T22:45:42.5590566Z",
-      "status": "Rolling out",
-      "modified": "2026-11-11T00:52:46.9500395Z",
+      "status": "Launched",
+      "modified": "2026-12-17T00:04:54.4997837Z",
       "locale": null,
       "availabilities": [
         {
@@ -38914,7 +39099,7 @@
     {
       "id": 567887,
       "title": "SharePoint: Viva Connections multi-home site management moving to SharePoint admin center",
-      "description": "Viva Connections multi-home site management is moving from the Microsoft 365 admin center (MAC) to the SharePoint Admin Center (SPAC). Administrators will be able to create and manage multiple Home sites, configure audience targeting, manage home site priority order, and remove Home sites directly from SPAC. Existing entry points in the Microsoft 365 admin center will direct administrators to the new SPAC experience. As part of this update, legacy Viva Connections (VC) instances and draft/enabled management concepts are being deprecated as Viva Connections administration is consolidated into SharePoint Home site management. Existing VC experiences will be upgraded to full Home sites.",
+      "description": "<p>Viva Connections multi-home site management is moving from the Microsoft 365 admin center (MAC) to the SharePoint Admin Center (SPAC). Administrators will be able to create and manage multiple Home sites, configure audience targeting, manage home site priority order, and remove Home sites directly from SPAC. Existing entry points in the Microsoft 365 admin center will direct administrators to the new SPAC experience. As part of this update, legacy Viva Connections (VC) instances and draft/enabled management concepts are being deprecated as Viva Connections administration is consolidated into SharePoint Home site management. Existing VC experiences will be upgraded to full Home sites.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -38922,8 +39107,7 @@
         "Desktop"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -38933,8 +39117,8 @@
       "generalAvailabilityDate": "2026-08",
       "previewAvailabilityDate": null,
       "created": "2026-07-29T23:07:26.9947260Z",
-      "status": "In development",
-      "modified": "2026-07-29T23:07:26.9947260Z",
+      "status": "Rolling out",
+      "modified": "2026-12-17T00:04:40.4344727Z",
       "locale": null,
       "availabilities": [
         {
@@ -40537,7 +40721,7 @@
     {
       "id": 566696,
       "title": "Thumbnail view for PDFs is available in OneDrive and SharePoint on the web",
-      "description": "We are improving PDF navigation in OneDrive and SharePoint on the web by adding a thumbnail view in the PDF viewer. Users will be able to open a thumbnail panel to visually browse pages in a PDF and jump directly to a selected page.\nThis update helps users navigate long PDFs more quickly, especially when they need to find a visual section, page layout, chart, image, or form page without scrolling page by page.",
+      "description": "<p>We are improving PDF navigation in OneDrive and SharePoint on the web by adding a thumbnail view in the PDF viewer. Users will be able to open a thumbnail panel to visually browse pages in a PDF and jump directly to a selected page.<br>\nThis update helps users navigate long PDFs more quickly, especially when they need to find a visual section, page layout, chart, image, or form page without scrolling page by page.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -40548,8 +40732,7 @@
         "Web"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -40559,8 +40742,8 @@
       "generalAvailabilityDate": "2026-08",
       "previewAvailabilityDate": null,
       "created": "2026-07-09T23:00:39.7653153Z",
-      "status": "In development",
-      "modified": "2026-07-09T23:00:39.7653153Z",
+      "status": "Launched",
+      "modified": "2026-12-16T17:17:08.1370032Z",
       "locale": null,
       "availabilities": [
         {
@@ -41429,7 +41612,7 @@
     {
       "id": 566695,
       "title": "OneDrive: Block screen capture for sensitivity-labeled PDFs in the OneDrive and SharePoint web viewer",
-      "description": "The OneDrive and SharePoint web PDF viewer will block screen capture in Microsoft Edge when users open PDFs whose sensitivity (MIP) label without Copy (EXTRACT) permission.",
+      "description": "<p>The OneDrive and SharePoint web PDF viewer will block screen capture in Microsoft Edge when users open PDFs whose sensitivity (MIP) label without Copy (EXTRACT) permission.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -41440,8 +41623,7 @@
         "Web"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -41451,8 +41633,8 @@
       "generalAvailabilityDate": "2026-08",
       "previewAvailabilityDate": null,
       "created": "2026-07-01T23:03:18.2442931Z",
-      "status": "In development",
-      "modified": "2026-07-16T23:08:19.0663227Z",
+      "status": "Launched",
+      "modified": "2026-12-16T17:17:08.1370032Z",
       "locale": null,
       "availabilities": [
         {
@@ -51518,7 +51700,7 @@
     {
       "id": 559389,
       "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-      "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go.",
+      "description": "<p>Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -51535,8 +51717,8 @@
       "generalAvailabilityDate": "2026-07",
       "previewAvailabilityDate": null,
       "created": "2026-03-26T23:15:28.5542283Z",
-      "status": "In development",
-      "modified": "2026-03-26T23:15:28.5542283Z",
+      "status": "Cancelled",
+      "modified": "2026-12-17T00:05:11.0675740Z",
       "locale": null,
       "availabilities": [
         {
@@ -51648,7 +51830,7 @@
     {
       "id": 557682,
       "title": "SharePoint: Entra B2B integration for external sharing in OneDrive & SharePoint",
-      "description": "OneDrive and SharePoint will use Microsoft Entra B2B as the invitation and authentication method for external users, replacing the legacy SharePoint One Time Passcode (SPO OTP) experience. External sharing will automatically create B2B guest accounts in your directory, delivering consistent external collaboration across Microsoft 365, stronger guest identity management, and modern security aligned with Microsoft Entra standards.",
+      "description": "<p>OneDrive and SharePoint will use Microsoft Entra B2B as the invitation and authentication method for external users, replacing the legacy SharePoint One Time Passcode (SPO OTP) experience. External sharing will automatically create B2B guest accounts in your directory, delivering consistent external collaboration across Microsoft 365, stronger guest identity management, and modern security aligned with Microsoft Entra standards.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -51660,8 +51842,7 @@
       ],
       "releaseRings": [
         "General Availability",
-        "Preview",
-        "Targeted Release"
+        "Preview"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -51671,8 +51852,8 @@
       "generalAvailabilityDate": "2026-04",
       "previewAvailabilityDate": "2026-05",
       "created": "2026-03-25T23:15:06.0700262Z",
-      "status": "In development",
-      "modified": "2026-03-25T23:15:06.0700262Z",
+      "status": "Rolling out",
+      "modified": "2026-12-17T00:05:23.8353793Z",
       "locale": null,
       "availabilities": [
         {
@@ -59864,7 +60045,7 @@
     {
       "id": 547828,
       "title": "Microsoft Edge: Protected Clipboard",
-      "description": "Admins shouldn’t have to choose between locking down copy/paste and risking data leaks. Protected Clipboard offers a smarter way for keeping sensitive data safe without disrupting user workflows. Leveraging Purview DLP policies to define trusted boundaries across managed cloud apps. Data inside those admin defined boundaries can stay protected while external data can enter if needed. Granular control for admins. Seamless productivity for users. ",
+      "description": "<p>Admins shouldn’t have to choose between locking down copy/paste and risking data leaks. Protected Clipboard offers a smarter way for keeping sensitive data safe without disrupting user workflows. Leveraging Purview DLP policies to define trusted boundaries across managed cloud apps. Data inside those admin defined boundaries can stay protected while external data can enter if needed. Granular control for admins. Seamless productivity for users.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -59881,17 +60062,17 @@
       "products": [
         "Microsoft Edge"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-03",
       "previewAvailabilityDate": null,
       "created": "2026-01-17T01:15:10.6375924Z",
       "status": "In development",
-      "modified": "2026-01-17T01:15:10.6375924Z",
+      "modified": "2026-12-17T00:05:36.2266681Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "March"
         }
       ]
     },
@@ -59914,17 +60095,17 @@
       "products": [
         "Microsoft Edge"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-03",
       "previewAvailabilityDate": null,
       "created": "2026-01-17T01:15:10.6375924Z",
       "status": "In development",
-      "modified": "2026-10-15T22:47:30.2267672Z",
+      "modified": "2026-12-17T00:06:28.4498540Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "March"
         }
       ]
     },
@@ -73426,7 +73607,7 @@
     {
       "id": 497132,
       "title": "SharePoint: Text Editor Copilot 'Refine' update ",
-      "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content. ",
+      "description": "<p>SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -73434,8 +73615,7 @@
         "Web"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -73443,9 +73623,9 @@
       ],
       "generalAvailabilityDate": "2025-07",
       "previewAvailabilityDate": null,
-      "created": "2025-07-09T23:00:43.0082408Z",
-      "status": "In development",
-      "modified": "2025-07-09T23:00:43.0082408Z",
+      "created": "2025-07-09T23:00:43.0000000Z",
+      "status": "Launched",
+      "modified": "2026-12-16T17:17:08.1370032Z",
       "locale": null,
       "availabilities": [
         {
@@ -78353,7 +78533,7 @@
     {
       "id": 484054,
       "title": "SharePoint: Design Ideas for Blank Flexible Sections",
-      "description": "When you add a blank flexible section to your page, you will now be able to open up the Design Ideas panel to get blank section suggestions just as you can for standard sections. ",
+      "description": "<p>When you add a blank flexible section to your page, you will now be able to open up the Design Ideas panel to get blank section suggestions just as you can for standard sections.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -78364,8 +78544,7 @@
         "Desktop"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -78373,9 +78552,9 @@
       ],
       "generalAvailabilityDate": "2025-03",
       "previewAvailabilityDate": null,
-      "created": "2025-03-06T22:45:53.0106936Z",
-      "status": "In development",
-      "modified": "2025-03-06T22:45:53.0106936Z",
+      "created": "2025-03-06T22:45:53.0000000Z",
+      "status": "Launched",
+      "modified": "2026-12-17T00:06:38.7958840Z",
       "locale": null,
       "availabilities": [
         {
@@ -78388,7 +78567,7 @@
     {
       "id": 484053,
       "title": "SharePoint: Design Ideas Suggests Images from Org Assets ",
-      "description": "SharePoint Design ideas can now pull from your Org Asset images to use within design ideas. If available when performing image suggestion, the first 3 ideas will show suggestions with images from org assets, whereas the rest of the ideas will use stock images. ",
+      "description": "<p>SharePoint Design ideas can now pull from your Org Asset images to use within design ideas. If available when performing image suggestion, the first 3 ideas will show suggestions with images from org assets, whereas the rest of the ideas will use stock images.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -78399,8 +78578,7 @@
         "Desktop"
       ],
       "releaseRings": [
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "moreInfoUrls": [],
       "products": [
@@ -78408,9 +78586,9 @@
       ],
       "generalAvailabilityDate": "2025-03",
       "previewAvailabilityDate": null,
-      "created": "2025-03-06T22:45:53.0106936Z",
-      "status": "In development",
-      "modified": "2025-03-06T22:45:53.0106936Z",
+      "created": "2025-03-06T22:45:53.0000000Z",
+      "status": "Launched",
+      "modified": "2026-12-17T00:07:57.1581813Z",
       "locale": null,
       "availabilities": [
         {
@@ -84055,7 +84233,7 @@
     {
       "id": 115482,
       "title": "Microsoft 365: Information Barriers (IB) upgrading from IB v1 to IB v2 with new capabilities",
-      "description": "Information Barriers (IB) V2 brings new capabilities including larger segment scale support, multi-segment support, and flexible people discoverability etc. Existing IB v1 tenants require an upgrade to IB v2 to take advantage of these new capabilities. This roadmap item is intended only for all IB v1 customers. All other customers will get IB v2 capabilities when they enable IB in their tenants. IB v2 upgrade will be opt-in.",
+      "description": "<p>Information Barriers (IB) V2 brings new capabilities including larger segment scale support, multi-segment support, and flexible people discoverability etc. Existing IB v1 tenants require an upgrade to IB v2 to take advantage of these new capabilities. This roadmap item is intended only for all IB v1 customers. All other customers will get IB v2 capabilities when they enable IB in their tenants. IB v2 upgrade will be opt-in.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -84075,22 +84253,22 @@
         "SharePoint",
         "Microsoft 365"
       ],
-      "generalAvailabilityDate": "2027-01",
-      "previewAvailabilityDate": "2025-10",
+      "generalAvailabilityDate": "2027-09",
+      "previewAvailabilityDate": "2027-03",
       "created": "2023-01-31T00:44:51.0500000Z",
       "status": "In development",
-      "modified": "2026-04-15T23:00:31.4173948Z",
+      "modified": "2026-12-17T00:08:03.5508385Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "September"
         },
         {
           "ring": "Preview",
-          "year": 2025,
-          "month": "October"
+          "year": 2027,
+          "month": "March"
         }
       ]
     },
