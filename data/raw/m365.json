@@ -62337,39 +62337,6 @@
       ]
     },
     {
-      "id": 537275,
-      "title": "Microsoft Purview: Data Loss Prevention-UX improvements to the DLP Alerts in Purview Portal",
-      "description": "We’re excited to announce UX improvements to the DLP Alerts Portal in Purview to help you triage incidents faster and more efficiently. What’s New: 1. Unified View: Events related to each alert are now available directly on the alerts page — no need to switch to new tab or drill down. 2. Faster Access: Access event details (e.g. Impacted assets) with just 1 click on the main alerts page itself, compared to 4 clicks earlier, reducing triage time significantly. 3. Enhanced Context: We've added 4 new columns - Location, DLP Rule name, DLP Policy name, Rule Action to display key alert and event attributes upfront — giving you more visibility at a glance. 4. Performance Boost: Cache improvements to ensure faster load times and a smoother experience. These updates are designed to streamline your workflow, reduce response times, and give you the context you need — all in a single, efficient view.\n",
-      "cloudInstances": [
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Purview"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-12-10T00:15:49.9355441Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:00:38.4267678Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 537288,
       "title": "Microsoft Copilot (Microsoft 365): Scatter image effect in Microsoft 365 Copilot",
       "description": "Use scatter image effect directly in Copilot Chat and the create experience to further customize your visual artifacts generated with Copilot.",
@@ -64036,39 +64003,6 @@
       ]
     },
     {
-      "id": 530579,
-      "title": "Microsoft Teams: Shared call history in Queues app",
-      "description": "Queues app now supports shared history for all missed, incoming, and outgoing calls in a queue. This new feature provides greater visibility and collaboration by allowing users to view a complete call history across the team. Shared history can be enabled by your Teams admin, who can choose to grant access to either: All members of the queue, or  Only authorized users",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-11-18T17:15:10.8979025Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:00:38.4267678Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 529864,
       "title": "Microsoft Copilot (Microsoft 365): Semantic Goodbye word for voice in Microsoft 365 Copilot ",
       "description": "<p>Now users can close a voice session on Windows by simply saying bye or goodbye when they want to close voice session. This, paired with \"Hey Copilot\" wake word, provides them with complete hands-free experience for voice in Microsoft 365 Copilot on Windows devices.</p>",
@@ -64674,39 +64608,6 @@
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
-        }
-      ]
-    },
-    {
-      "id": 526786,
-      "title": "Excel: Python in Excel",
-      "description": "Python in Excel allows you to bring the capabilities of Python directly into the Excel grid. As a part of this feature, users will be able to add Python formulas directly into their workbooks without any installation required. These Python formulas will be run by Excel in a secure container on the Microsoft Cloud with enterprise-level security as a compliant Microsoft 365 connected experience.",
-      "cloudInstances": [
-        "GCC High"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Excel"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-11-18T00:00:20.9990232Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:00:38.4267678Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
           "month": "January"
         }
       ]
@@ -70152,37 +70053,6 @@
       ]
     },
     {
-      "id": 503111,
-      "title": "Outlook: New third-party enriched properties available for customizing profile cards",
-      "description": "Customers can now customize their M365 profile cards by adding new properties such as Cost Center, Role, Employee Type, Employee ID and Division. These properties will show in the Contact Information section and can be ingested from external sources like HR systems, so that users' profiles are enriched with relevant information.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-09-10T23:15:44.7646216Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:00:38.4267678Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 503106,
       "title": "Microsoft Teams: Call history Admin control",
       "description": "Teams admins can now control whether Teams meetings and calls appear in users’ iPhone call logs.",
@@ -74799,37 +74669,6 @@
       ]
     },
     {
-      "id": 495833,
-      "title": "Microsoft Edge: A Refreshed Profile Flyout Experience for Better Clarity and Actionability",
-      "description": "We’re updating the Microsoft Edge profile flyout to deliver a cleaner, more intuitive experience. The refreshed design makes it easier to distinguish between work and personal profiles, manage credentials, and quickly access key settings—all within a polished interface that supports modern browsing needs. With streamlined sign-in, clearer profile types, and organization branding preserved, this update enables a more efficient and trustworthy experience for customers.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-06-04T23:15:39.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:15:37.4372876Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 495468,
       "title": "Outlook: Show teammates' calendars in the left navigation pane",
       "description": "Users can now see their teammates' calendars (including peers, direct reports, and managers) automatically displayed in the left navigation pane of the new outlook. #newoutlookforwindows",
@@ -76029,38 +75868,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "October"
-        }
-      ]
-    },
-    {
-      "id": 490059,
-      "title": "Outlook: Offline Support for Calendar - Create, Edit and Delete Event support",
-      "description": "We are adding more offline functionality in the new Outlook for Windows. You will now be able to create, edit, and delete events in your calendar when not connected to the internet. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-09",
-      "previewAvailabilityDate": null,
-      "created": "2025-05-07T23:15:15.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-18T00:00:38.4267678Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "September"
         }
       ]
     },
