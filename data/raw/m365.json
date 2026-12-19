@@ -2,6 +2,142 @@
   "@odata.context": "https://relcomms-prod-dagnegedescbeefs.b02.azurefd.net/api/v2/$metadata#M365",
   "value": [
     {
+      "id": 583626,
+      "title": "SharePoint: Target news notifications to a specific audience",
+      "description": "<p>Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD"
+      ],
+      "platforms": [
+        "Desktop",
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "SharePoint",
+        "Microsoft Viva"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-18T23:15:16.8308547Z",
+      "status": "In development",
+      "modified": "2026-12-18T23:15:16.8308547Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 583361,
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "description": "<p>Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.</p>\n<p>When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.</p>\n<p>This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-18T23:15:16.8308547Z",
+      "status": "In development",
+      "modified": "2026-12-18T23:15:16.8308547Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
+      "id": 583236,
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "description": "<p>The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime.</p>\n<p>This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on:</p>\n<ul>\n<li>If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license.</li>\n<li>Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release.</li>\n<li>This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected.</li>\n</ul>\n<p>The change happens automatically. No admin action is required.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Power Platform governance and administration"
+      ],
+      "generalAvailabilityDate": "2027-02",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-18T23:15:16.8308547Z",
+      "status": "In development",
+      "modified": "2026-12-18T23:15:16.8308547Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 573622,
+      "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
+      "description": "<p>The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some features move to the base app or become global apps, while others stay specific to the Finish market.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability",
+        "Preview"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Business Central"
+      ],
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2026-12",
+      "created": "2026-12-18T23:07:57.3748527Z",
+      "status": "In development",
+      "modified": "2026-12-18T23:07:57.3748527Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
+    {
       "id": 583238,
       "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
       "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
@@ -10341,8 +10477,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "created": "2026-11-11T00:56:01.1053638Z",
-      "status": "In development",
-      "modified": "2026-11-11T00:56:01.1053638Z",
+      "status": "Rolling out",
+      "modified": "2026-12-18T23:07:22.5381400Z",
       "locale": null,
       "availabilities": [
         {
@@ -23604,8 +23740,8 @@
       "generalAvailabilityDate": "2026-09",
       "previewAvailabilityDate": "2025-05",
       "created": "2026-10-16T19:08:59.9136726Z",
-      "status": "Rolling out",
-      "modified": "2026-10-16T19:08:59.9136726Z",
+      "status": "Launched",
+      "modified": "2026-12-18T23:08:36.4686929Z",
       "locale": null,
       "availabilities": [
         {
@@ -28953,8 +29089,8 @@
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": "2026-11",
       "created": "2026-10-02T22:01:21.5170479Z",
-      "status": "In development",
-      "modified": "2026-11-04T23:59:50.7561907Z",
+      "status": "Launched",
+      "modified": "2026-12-18T23:08:53.5203037Z",
       "locale": null,
       "availabilities": [
         {
@@ -37760,8 +37896,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-08-11T22:53:53.8434828Z",
-      "status": "Rolling out",
-      "modified": "2026-11-11T00:52:46.9500395Z",
+      "status": "Launched",
+      "modified": "2026-12-18T23:09:14.0815329Z",
       "locale": null,
       "availabilities": [
         {
@@ -46146,7 +46282,7 @@
     {
       "id": 561035,
       "title": "Microsoft Edge: Allow M365 authentication popups in work profiles",
-      "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy.</p>",
+      "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -46163,8 +46299,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": null,
       "created": "2026-05-12T23:00:33.7315139Z",
-      "status": "In development",
-      "modified": "2026-09-08T22:57:21.0269239Z",
+      "status": "Cancelled",
+      "modified": "2026-12-18T23:09:34.3250738Z",
       "locale": null,
       "availabilities": [
         {
@@ -59408,37 +59544,6 @@
       ]
     },
     {
-      "id": 551198,
-      "title": "Microsoft Edge: v.145 - Navigation management for Progress Web Apps",
-      "description": "Microsoft Edge has improved how a Progressive Web App (PWA) handles user navigation. When a user clicks a link, the browser will determine whether it should launch the installed PWA or open a new browser tab to give users a more seamless experience.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2026-01-28T00:00:53.9203303Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 551196,
       "title": "Microsoft Viva: Copilot Analytics - Copilot configuration insights in the Copilot Dashboard Readiness page",
       "description": "The Copilot Dashboard’s updated Readiness page provides IT leaders with tailored Copilot configuration recommendations. Th suggested settings are meant to streamline deployment, enhance user experience, and help users get most out of Microsoft 365 Copilot, Copilot Chat and agents. #copilotcontrolsystem",
@@ -60275,39 +60380,6 @@
           "ring": "Preview",
           "year": 2026,
           "month": "January"
-        }
-      ]
-    },
-    {
-      "id": 547825,
-      "title": "Microsoft Teams: Queues app historical reporting supports 45 days of data",
-      "description": "Historical reporting within Queues app will now support 45 days of historical data. The report will default a 7-day range with ability to customize the reporting range with up to 45 days of history.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2026-01-15T00:15:15.7245648Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
         }
       ]
     },
@@ -66096,8 +66168,8 @@
       "generalAvailabilityDate": "2026-11",
       "previewAvailabilityDate": "2026-06",
       "created": "2025-10-27T23:15:26.5090759Z",
-      "status": "Rolling out",
-      "modified": "2026-11-05T00:00:11.1838176Z",
+      "status": "Launched",
+      "modified": "2026-12-18T23:09:58.2444717Z",
       "locale": null,
       "availabilities": [
         {
@@ -69138,37 +69210,6 @@
           "ring": "Preview",
           "year": 2026,
           "month": "June"
-        }
-      ]
-    },
-    {
-      "id": 503593,
-      "title": "Microsoft Edge: v.145 - Adding protection against malicious sideloaded extensions",
-      "description": "Microsoft Edge will detect and revoke malicious sideloaded extensions.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-09-25T23:15:43.0265780Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
         }
       ]
     },
@@ -72697,37 +72738,6 @@
       ]
     },
     {
-      "id": 498641,
-      "title": "Microsoft Edge: v.145 - Add “Summarize” and “Explain” Copilot actions in PDF reader",
-      "description": "Microsoft Edge will expand its existing “Ask Copilot” integration in the built-in PDF reader by introducing two new actions — “Summarize” and “Explain.” These options will allow users to generate a concise overview or simplify complex content within a PDF or selected portion. The new actions build on the existing “Ask Copilot” integration and follow the same enterprise controls and policies.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-07-25T22:15:54.6982500Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 499076,
       "title": "Microsoft Purview Compliance Portal: Information Protection- Scan existing files in SharePoint and OneDrive for business for sensitive information",
       "description": "<p>This new capability will enable admins to scan existing files at rest in SharePoint or OneDrive for business for sensitive data.</p>",
@@ -72921,38 +72931,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "July"
-        }
-      ]
-    },
-    {
-      "id": 498897,
-      "title": "Outlook: Global Address List Redesign",
-      "description": "The Global Address List, or Address Book, is getting a major visual redesign to make it easier to navigate, show more contact information in the search results list, improve its accessibility, and improve its appearance overall. This window is accessible via the To/Cc/Bcc buttons in the email compose form. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-10",
-      "previewAvailabilityDate": null,
-      "created": "2025-07-22T23:15:27.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "October"
         }
       ]
     },
@@ -74835,38 +74813,6 @@
           "ring": "General Availability",
           "year": 2026,
           "month": "April"
-        }
-      ]
-    },
-    {
-      "id": 495466,
-      "title": "Outlook: Editor (Proofing and Spellcheck) ",
-      "description": "Automatic spelling and grammar checking when composing an email message. Corrections are underlined on the draft, and clicking on them reveals suggested corrections.",
-      "cloudInstances": [
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-10",
-      "previewAvailabilityDate": null,
-      "created": "2025-05-29T23:00:52.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "October"
         }
       ]
     },
@@ -78204,37 +78150,6 @@
       ]
     },
     {
-      "id": 483487,
-      "title": "Outlook: New Outlook for Windows - Reply To header",
-      "description": "Users will be able to toggle a \"Reply to\" field in the email compose form, which will allow them to add one or multiple addresses which will be used as the recipients for any replies to that message. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-05",
-      "previewAvailabilityDate": null,
-      "created": "2025-03-11T23:30:29.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "May"
-        }
-      ]
-    },
-    {
       "id": 482411,
       "title": "SharePoint: Design ideas for quick links webpart ",
       "description": "Design Ideas now provides formatting suggestions for the quick links webpart. This includes suggesting icons and images for a given link, as well as showing how the webpart would look with different card sizes, for single quick link webparts in a section.",
@@ -78499,37 +78414,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "December"
-        }
-      ]
-    },
-    {
-      "id": 483488,
-      "title": "Outlook: External tag in contact suggestions",
-      "description": "An \"External\" tag will be added to contact suggestions that appear in the dropdown when entering contacts in the email compose form in the new Outlook for Windows. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-05",
-      "previewAvailabilityDate": null,
-      "created": "2025-02-28T21:45:15.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-19T00:15:25.4264545Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "May"
         }
       ]
     },
