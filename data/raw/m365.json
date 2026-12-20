@@ -61949,37 +61949,6 @@
       ]
     },
     {
-      "id": 542183,
-      "title": "Microsoft Edge: v.145 - Introducing a new policy that can enable/disable web app installation from the browser",
-      "description": "Admins can control whether users can install web apps through the browser using the WebAppInstallByUserEnabled policy.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-12-12T23:00:26.1125443Z",
-      "status": "Launched",
-      "modified": "2026-02-20T00:00:24.8279465Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 541832,
       "title": "Microsoft Edge: v. 149 - Clarify choices surrounding third-party cookie settings",
       "description": "Language under Settings > Privacy, search, and services > Cookies will be clarified to better describe the choices users have in managing third-party cookies.",
@@ -65063,37 +65032,6 @@
       ]
     },
     {
-      "id": 526798,
-      "title": "Microsoft Edge: Announcement page on update experience",
-      "description": "Edge for Business will introduce a \"What's New\" enhancements page to the Edge update experience. This page will help your users understand how to best utilize the browser's newest features for maximum productivity. ",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-11-07T00:30:39.8306617Z",
-      "status": "Launched",
-      "modified": "2026-02-20T00:00:24.8279465Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 526787,
       "title": "Microsoft 365: People Skills profile editing improvements",
       "description": "People Skills is releasing two updates to give you more control over how others see your skills profile and ease of access for skill profile management.  With these updates, you can easily control the order in which the skills you confirm are displayed to others in your profile card. Additionally, you'll find a new deep link directly to skill profile editing from the Skills component on the profile card.\nThese updates will begin rollout to customers in November and are expected to be available to all People Skills customers by December.",
@@ -65123,38 +65061,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "December"
-        }
-      ]
-    },
-    {
-      "id": 525366,
-      "title": "Microsoft Edge: v.145 - Securely enable AI generated applications",
-      "description": "Leverage the latest AI advancements to build prototypes, learning applications or interactive reports using your favorite tools in Edge without worrying about your data. This extension enables apps to leverage some new security improvements for safely executing AI generated code.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Edge",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-11-06T00:00:20.5302618Z",
-      "status": "Launched",
-      "modified": "2026-02-20T00:00:24.8279465Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
         }
       ]
     },
@@ -72835,38 +72741,6 @@
       ]
     },
     {
-      "id": 498920,
-      "title": "Outlook: Wait on Send for oversharing dialog in New Outlook ",
-      "description": "New Outlook for Windows will now support Wait on Send for Oversharing.\nThis feature allows admins to block sending of emails in case DLP policy evaluation is not completed for labeled or sensitive content. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-12",
-      "previewAvailabilityDate": null,
-      "created": "2025-07-23T23:00:18.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-20T00:00:24.8279465Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "December"
-        }
-      ]
-    },
-    {
       "id": 498916,
       "title": "Microsoft Purview Compliance Portal: Information Protection - Admin unit scoping in Content Explorer and Data Explorer",
       "description": "This feature introduces Admin Unit scoping to both Content Explorer and Data Explorer, enabling more granular visibility and control over M365 data. It ensures that data exploration respects organizational boundaries defined by Admin Units, enhancing compliance and governance.",
@@ -73114,39 +72988,6 @@
       "created": "2025-07-17T23:00:21.0000000Z",
       "status": "Rolling out",
       "modified": "2025-09-09T23:15:14.7186978Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "August"
-        }
-      ]
-    },
-    {
-      "id": 498355,
-      "title": "Microsoft Teams: New VDI solution for Teams optimization in Amazon WorkSpaces",
-      "description": "New VDI solution for Teams introduces multimedia offloading and optimization solution for Microsoft Teams when running in Amazon WorkSpaces (Personal and Pools).\nUsers of the WorkSpaces Client for Windows can enjoy a high-definition experience in virtual desktops, where audio/video/screensharing are offloaded to the user's device and processed by the SlimCore media engine.\nThis entry applies to WorkSpaces only (AppStream is not supported).",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2025-08",
-      "previewAvailabilityDate": null,
-      "created": "2025-07-16T23:00:54.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-20T00:00:24.8279465Z",
       "locale": null,
       "availabilities": [
         {
