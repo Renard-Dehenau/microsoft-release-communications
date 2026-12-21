@@ -63141,42 +63141,6 @@
       ]
     },
     {
-      "id": 534487,
-      "title": "Microsoft Teams: Autocorrect in Teams compose",
-      "description": "Users will now have commonly misspelled words automatically corrected in compose.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-12-03T00:15:38.5791529Z",
-      "status": "Launched",
-      "modified": "2026-02-20T23:15:06.0932125Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 530578,
       "title": "Microsoft Edge: v.153 - Tracking prevention when browsing InPrivate ",
       "description": "<p>Microsoft Edge is unifying the tracking prevention experience for non-InPrivate and InPrivate browsing windows.  Microsoft Edge will use the same tracking prevention setting as a normal browsing window when in InPrivate mode.</p>",
@@ -74969,39 +74933,6 @@
       ]
     },
     {
-      "id": 493320,
-      "title": "Microsoft Teams: Line key configuration on Teams Phone devices from Teams Admin Center (TAC)",
-      "description": "This feature allows admins to configure line keys for various scenarios on Teams phone devices, including personal and common area phones (CAP). Scenarios supported include speed dial, shared line, collaborative call delegation, and call transfers. This item's rollout was paused and will begin in 2026. We apologize for any inconvenience.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Teams and Surface Devices"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-05-21T23:15:06.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-20T23:15:06.0932125Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 490060,
       "title": "Outlook: Offline Support for Calendar - Create, Edit and Delete Event support for GCC-M",
       "description": "We are adding more offline functionality in the new Outlook for Windows. You will now be able to create, edit, and delete events in your calendar when not connected to the internet. #newoutlookforwindows",
@@ -79811,40 +79742,6 @@
           "ring": "General Availability",
           "year": 2027,
           "month": "September"
-        }
-      ]
-    },
-    {
-      "id": 470597,
-      "title": "Microsoft Teams: Shared tab in channel",
-      "description": "The Files tab in channels is now \"Shared\". In addition to files that are currently shown from document library, new experience will also show all the files and links shared in the channel conversations. This makes it easier to find content all in one place.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2025-11",
-      "previewAvailabilityDate": null,
-      "created": "2024-12-10T00:15:43.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-20T23:15:06.0932125Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "November"
         }
       ]
     },
