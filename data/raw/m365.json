@@ -2,6 +2,39 @@
   "@odata.context": "https://relcomms-prod-dagnegedescbeefs.b02.azurefd.net/api/v2/$metadata#M365",
   "value": [
     {
+      "id": 583099,
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "description": "<p>Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.</p>",
+      "cloudInstances": [
+        "GCC High"
+      ],
+      "platforms": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-22T00:03:26.6186916Z",
+      "status": "In development",
+      "modified": "2026-12-22T00:03:26.6186916Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
       "id": 583626,
       "title": "SharePoint: Target news notifications to a specific audience",
       "description": "<p>Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified.</p>",
@@ -11383,22 +11416,22 @@
         "Microsoft Teams",
         "Microsoft Copilot (Microsoft 365)"
       ],
-      "generalAvailabilityDate": "2027-01",
-      "previewAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-04",
+      "previewAvailabilityDate": "2027-04",
       "created": "2026-11-06T23:04:41.4945010Z",
       "status": "In development",
-      "modified": "2026-11-20T23:20:27.8711754Z",
+      "modified": "2026-12-22T00:09:31.0733504Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "January"
+          "month": "April"
         },
         {
           "ring": "Preview",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "April"
         }
       ]
     },
@@ -16530,17 +16563,17 @@
       "products": [
         "Planner"
       ],
-      "generalAvailabilityDate": "2026-12",
+      "generalAvailabilityDate": "2027-01",
       "previewAvailabilityDate": null,
       "created": "2026-10-23T21:59:27.9147925Z",
       "status": "In development",
-      "modified": "2026-10-23T21:59:27.9147925Z",
+      "modified": "2026-12-22T00:03:32.3135917Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
-          "year": 2026,
-          "month": "December"
+          "year": 2027,
+          "month": "January"
         }
       ]
     },
