@@ -2,7 +2,7 @@
   "M365": {
     "ApiUrl": "https://microsoft.com/releasecommunications/api/v2/M365",
     "RecordPath": "value",
-    "RecordCount": 2432,
+    "RecordCount": 2427,
     "Fields": [
       "availabilities",
       "cloudInstances",

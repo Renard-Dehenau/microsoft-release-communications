@@ -1,9 +1,9 @@
 {
   "Pipeline": "microsoft-release-communications",
-  "StartedAt": "2026-12-22T12:37:24Z",
-  "CompletedAt": "2026-12-22T12:37:31Z",
+  "StartedAt": "2026-12-23T12:14:18Z",
+  "CompletedAt": "2026-12-23T12:14:23Z",
   "SchemaVersion": "1.0",
-  "TotalAcceptedRecords": 2532,
+  "TotalAcceptedRecords": 2527,
   "TotalRejectedRecords": 0,
   "CombinedOutput": "data/normalized/microsoft-release-communications.csv",
   "M365Output": "data/normalized/m365-release-communications.csv",
@@ -14,8 +14,8 @@
       "SourceKey": "M365",
       "ApiUrl": "https://microsoft.com/releasecommunications/api/v2/M365",
       "RecordPath": "value",
-      "RawRecordCount": 2432,
-      "AcceptedRecordCount": 2432,
+      "RawRecordCount": 2427,
+      "AcceptedRecordCount": 2427,
       "RejectedRecordCount": 0,
       "ConfiguredUrl": "https://microsoft.com/releasecommunications/api/v2/M365",
       "EffectiveUrl": "https://www.microsoft.com/releasecommunications/api/v2/M365",
@@ -23,7 +23,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2026-12-22T12:37:27Z"
+      "DownloadedAt": "2026-12-23T12:14:19Z"
     },
     {
       "SourceKey": "AZURE",
@@ -38,7 +38,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2026-12-22T12:37:30Z"
+      "DownloadedAt": "2026-12-23T12:14:22Z"
     }
   ]
 }
