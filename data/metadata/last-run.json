@@ -1,7 +1,7 @@
 {
   "Pipeline": "microsoft-release-communications",
-  "StartedAt": "2026-12-25T12:08:13Z",
-  "CompletedAt": "2026-12-25T12:08:22Z",
+  "StartedAt": "2026-12-26T11:38:12Z",
+  "CompletedAt": "2026-12-26T11:38:18Z",
   "SchemaVersion": "1.0",
   "TotalAcceptedRecords": 2521,
   "TotalRejectedRecords": 0,
@@ -23,7 +23,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2026-12-25T12:08:15Z"
+      "DownloadedAt": "2026-12-26T11:38:14Z"
     },
     {
       "SourceKey": "AZURE",
@@ -38,7 +38,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2026-12-25T12:08:20Z"
+      "DownloadedAt": "2026-12-26T11:38:17Z"
     }
   ]
 }
