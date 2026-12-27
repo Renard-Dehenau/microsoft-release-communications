@@ -61140,44 +61140,6 @@
       ]
     },
     {
-      "id": 543969,
-      "title": "Microsoft Purview: Information Protection-Email attachment Preview in Activity Explorer",
-      "description": "We're enhancing Activity Explorer to provide greater visibility into sensitive data flagged in Exchange Online. Previously, only the message body was viewable, which limited insight into flagged content. With this update, admins will be able to preview email attachments directly within Activity Explorer—without needing to download the email.",
-      "cloudInstances": [
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Purview"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": "2026-01",
-      "created": "2025-12-31T00:15:43.2216472Z",
-      "status": "Launched",
-      "modified": "2026-02-26T23:45:10.3272098Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        },
-        {
-          "ring": "Preview",
-          "year": 2026,
-          "month": "January"
-        }
-      ]
-    },
-    {
       "id": 529855,
       "title": "Microsoft Entra: Conditional Access support for Entra ID Account Recovery",
       "description": "Microsoft Entra ID Account Recovery is an advanced authentication recovery mechanism that enables users to regain access to their organizational accounts when they've lost access to all registered authentication methods. This feature adds additional support for protecting the account recovery flow by enabling CA policies to be applied. Learn more",
@@ -75953,46 +75915,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "August"
-        }
-      ]
-    },
-    {
-      "id": 490565,
-      "title": "SharePoint: Modern SharePoint Page Templates",
-      "description": "The Modern SharePoint Page Templates feature introduces a new Template Gallery, providing users with a centralized hub to discover, preview, and select from over 50 modern out-of-the-box (OOB) templates and custom templates. This feature empowers users to create high-quality, on-brand pages effortlessly, enhancing productivity while ensuring consistency and visual appeal across SharePoint sites. Key highlights: Template Gallery: Centralized hub to access both Saved on this site (custom templates) and From Microsoft (OOB templates). 50+ new OOB templates: A collection of aesthetically pleasing, professional, and easy-to-use templates that empower users to quickly create visually engaging and consistent content for common use cases like status updates, event announcements, and team introductions.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "SharePoint"
-      ],
-      "generalAvailabilityDate": "2026-03",
-      "previewAvailabilityDate": "2026-03",
-      "created": "2025-04-22T23:15:19.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-26T23:45:10.3272098Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "March"
-        },
-        {
-          "ring": "Preview",
-          "year": 2026,
-          "month": "March"
         }
       ]
     },
