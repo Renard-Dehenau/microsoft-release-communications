@@ -59725,40 +59725,6 @@
       ]
     },
     {
-      "id": 549287,
-      "title": "Outlook: New search folder types",
-      "description": "Search folders are being moved to the Settings experience in the new Outlook for Windows and web, improving discoverability and alignment with modern organization workflows. In addition, we are expanding supported search folder types, including mail with attachments, old mail, and large mail and more. Users will also gain the ability to filter search folders by specific folders, providing more precise control over how email is organized and surfaced. #newoutlookforwindows",
-      "cloudInstances": [
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2026-03",
-      "previewAvailabilityDate": null,
-      "created": "2026-01-28T00:00:53.9203303Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "March"
-        }
-      ]
-    },
-    {
       "id": 551195,
       "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
       "description": "<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
@@ -60186,38 +60152,6 @@
         },
         {
           "ring": "Preview",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
-      "id": 549286,
-      "title": "Outlook: New search folder types",
-      "description": "Search Folders are being moved to the Settings experience in the new Outlook for Web and Windows, improving discoverability and alignment with modern organization workflows. In addition, we are expanding supported Search Folder types, including Mail with attachments, Old mail, and Large mail and more. Users will also gain the ability to filter Search Folders by specific folders, providing more precise control over how email is organized and surfaced. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2026-01-21T00:15:51.9899288Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
           "year": 2026,
           "month": "February"
         }
@@ -62059,40 +61993,6 @@
       ]
     },
     {
-      "id": 542194,
-      "title": "Minecraft Education: Update v1.21.13",
-      "description": "The \"Copper, Collaborate & Compete\" update for Minecraft Education, bringing the version to 1.21.13.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Minecraft Education"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2025-12-12T00:15:16.5576040Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 542187,
       "title": "Microsoft Purview: Data Security Triage agent in DLP is generally available worldwide",
       "description": "The Data Security Triage Agent creates an agent-managed alert queue that identifies and prioritizes the DLP and IRM alerts that pose the greatest risk to your organization. It delivers a summary and clear explanation for why each alert was prioritized, helping analysts focus on what matters most.\nFor this GA release, we’re introducing expanded coverage (which also includes Endpoint DLP alerts as well as alerts that leverage Custom SITs (Sensitive Information Types)) and support for Entra Agent ID.",
@@ -63414,41 +63314,6 @@
           "ring": "General Availability",
           "year": 2026,
           "month": "February"
-        }
-      ]
-    },
-    {
-      "id": 523215,
-      "title": "Outlook: Run rule over a specific folder",
-      "description": "Run Rule on Specific Folder enables users to manually apply an existing rule to a chosen folder instead of running it only on incoming mail in Inbox. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2026-01",
-      "previewAvailabilityDate": null,
-      "created": "2025-11-26T00:45:03.2716697Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "January"
         }
       ]
     },
@@ -71737,38 +71602,6 @@
       ]
     },
     {
-      "id": 498159,
-      "title": "Microsoft Teams: Chat Notes",
-      "description": "A new collaborative space is now available directly from your Teams chat, enabling real-time collaboration, organization of key information, and streamlined communications. Chat notes is available in 1:1 and group chat, and is accessible only to the chat members. Add images, format text, share Loop components, and mention chat members when you require their attention.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Teams"
-      ],
-      "generalAvailabilityDate": "2025-10",
-      "previewAvailabilityDate": null,
-      "created": "2025-08-05T23:15:48.1497713Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "October"
-        }
-      ]
-    },
-    {
       "id": 499422,
       "title": "Microsoft Viva: Copilot Analytics - Copilot Studio agent report in Insights enhanced with autonomous agents.",
       "description": "Enhancement to Copilot studio agents report (Viva Insights) - 1. Inclusion of agents with \"generative\" orchestration 2. Autonomous agent adoption and impact (maker led time and cost saving).",
@@ -79609,41 +79442,6 @@
       ]
     },
     {
-      "id": 473439,
-      "title": "Outlook: Online archive for shared mailboxes in the new Outlook for Windows",
-      "description": "Online archive mailboxes will appear in the folder pane alongside other accounts, making it easier to access archived content for shared mailboxes. #newoutlookforwindows",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Outlook"
-      ],
-      "generalAvailabilityDate": "2025-09",
-      "previewAvailabilityDate": null,
-      "created": "2024-12-18T00:15:02.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "September"
-        }
-      ]
-    },
-    {
       "id": 421188,
       "title": "Microsoft Teams: Inline preview of files shared",
       "description": "Now you can review a file shared in chat and channels in your flow of work. Select ‘preview’ and scroll through the file’s content without leaving the chat or channel.",
@@ -79750,37 +79548,6 @@
           "ring": "General Availability",
           "year": 2025,
           "month": "February"
-        }
-      ]
-    },
-    {
-      "id": 473447,
-      "title": "Microsoft 365 (Microsoft Copilot): Copilot Chat - Loop Notebooks in ContextIQ",
-      "description": "When grounding your prompts in Copilot Chat, you will be able to use ContextIQ to scope to your Loop Notebooks content in the Files tab.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "generalAvailabilityDate": "2025-12",
-      "previewAvailabilityDate": null,
-      "created": "2024-12-17T00:15:02.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "December"
         }
       ]
     },
@@ -81760,39 +81527,6 @@
       ]
     },
     {
-      "id": 422503,
-      "title": "Microsoft Purview compliance portal: Insider Risk Management - Administrative units support",
-      "description": "Administrative units allow admins with appropriate permissions to subdivide the organization into smaller units, and then assign specific admins or role groups that can manage only the members of those units. For example, German administrators can only create/manage policies for only German users, and German investigators can only investigate alerts and activities from only German users.\n\nMicrosoft Purview Insider Risk Management correlates various signals to identify potential malicious or inadvertent insider risks, such as IP theft, data leakage, and security violations. Insider Risk Management enables customers to create policies based on their own internal policies, governance, and organizational requirements. Built with privacy by design, users are pseudonymized by default, and role-based access controls and audit logs are in place to help ensure user-level privacy.",
-      "cloudInstances": [
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Purview"
-      ],
-      "generalAvailabilityDate": "2026-02",
-      "previewAvailabilityDate": null,
-      "created": "2024-10-21T23:30:37.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2026,
-          "month": "February"
-        }
-      ]
-    },
-    {
       "id": 410396,
       "title": "Microsoft Viva: Import HRIS data in Viva Glint from Microsoft Admin Center",
       "description": "<p>Customers will be able to use various connectors to HRIS tools to import HRIS data into Viva Glint from Microsoft Admin Center.</p>",
@@ -82301,46 +82035,6 @@
           "ring": "General Availability",
           "year": 2027,
           "month": "January"
-        }
-      ]
-    },
-    {
-      "id": 409965,
-      "title": "Microsoft Purview compliance portal: Insider Risk Management- Adaptive scopes",
-      "description": "Ability to target IRM policies using global Adaptive Scopes. Adaptive scopes within IRM policies allow admins to use existing adaptive scopes created on the Microsoft Purview compliance portal within IRM policies, Adaptive scopes can be created using queries to define user groups dynamically. This feature provides more powerful targeting for policies, allowing different settings to be assigned to users based on attributes from Entra ID without the administrative burden of creating and maintaining groups.\nMicrosoft Purview Insider Risk Management correlates various signals to identify potential malicious or inadvertent insider risks, such as IP theft, data leakage, and security violations. Insider Risk Management enables customers to create policies based on their own internal policies, governance, and organizational requirements. Built with privacy by design, users are pseudonymized by default, and role-based access controls and audit logs are in place to help ensure user-level privacy.",
-      "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releaseRings": [
-        "General Availability",
-        "Preview"
-      ],
-      "moreInfoUrls": [],
-      "products": [
-        "Microsoft Purview"
-      ],
-      "generalAvailabilityDate": "2025-04",
-      "previewAvailabilityDate": "2024-08",
-      "created": "2024-09-16T23:30:04.0000000Z",
-      "status": "Launched",
-      "modified": "2026-02-27T23:15:13.4073748Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "General Availability",
-          "year": 2025,
-          "month": "April"
-        },
-        {
-          "ring": "Preview",
-          "year": 2024,
-          "month": "August"
         }
       ]
     },
