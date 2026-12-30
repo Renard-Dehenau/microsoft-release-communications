@@ -1,0 +1,65 @@
+{
+  "Format": "release-history-v1",
+  "Dataset": "microsoft-release-communications-history",
+  "Delimiter": ",",
+  "Columns": [
+    "SnapshotDate",
+    "RecordId",
+    "ContentHash",
+    "SourceKey",
+    "SourceSystem",
+    "SourceType",
+    "SourceId",
+    "Title",
+    "Summary",
+    "Product",
+    "Products",
+    "Category",
+    "Status",
+    "LifecycleStage",
+    "UpdateType",
+    "PublishedDate",
+    "ModifiedDate",
+    "ReleaseDate",
+    "StartDate",
+    "EndDate",
+    "DaysToRelease",
+    "DaysToEnd",
+    "ActionRequired",
+    "SecurityRelated",
+    "Platforms",
+    "CloudInstances",
+    "Tags",
+    "SourceUrl",
+    "ApiUrl",
+    "FirstSeenAt",
+    "LastSeenAt",
+    "SchemaVersion",
+    "ExtractedAt",
+    "RawPayload"
+  ],
+  "Rows": 42352,
+  "Parts": [
+    {
+      "File": "part-000001.csv.gz",
+      "Rows": 15698,
+      "Bytes": 6341311,
+      "CsvBytes": 39932351,
+      "Sha256": "8178c2deae5bdd4d1ba1ea1c3d992be0a682845ddfcea1d733cd7583e98ba860"
+    },
+    {
+      "File": "part-000002.csv.gz",
+      "Rows": 15810,
+      "Bytes": 6383824,
+      "CsvBytes": 39933478,
+      "Sha256": "67952603d683b6c806d012b5156c278928fdfb00ba4712ddf47afa6f8579d97f"
+    },
+    {
+      "File": "part-000003.csv.gz",
+      "Rows": 10844,
+      "Bytes": 4354381,
+      "CsvBytes": 27144997,
+      "Sha256": "a811a1b5a75c105ae9fa87117d482fad3ea2158dd5f4a480a27687080e80b90a"
+    }
+  ]
+}

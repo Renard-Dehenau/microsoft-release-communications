@@ -2,6 +2,102 @@
   "@odata.context": "https://relcomms-prod-dagnegedescbeefs.b02.azurefd.net/api/v2/$metadata#M365",
   "value": [
     {
+      "id": 583883,
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "description": "<p>Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks.</p>\n<p>This helps teams reduce manual effort, act sooner, and keep work moving.</p>",
+      "cloudInstances": [
+        "GCC High"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger"
+      ],
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "generalAvailabilityDate": "2027-02",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-30T00:00:14.6076457Z",
+      "status": "In development",
+      "modified": "2026-12-30T00:00:14.6076457Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "February"
+        }
+      ]
+    },
+    {
+      "id": 582810,
+      "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics",
+      "description": "<p>Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively. Key enhancements include:</p>\n<ul>\n<li>Additional performance metrics: Monitor Average Handle Time (AHT), Representative Transfer Rate, and Representative Occupancy to gain deeper insights into handling efficiency, transfers, and representative workload.</li>\n<li>Business unit-level aggregation: View aggregated performance metrics across business units in the Queue view to better understand operational performance at the business unit level.</li>\n</ul>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Dynamics 365 Contact Center"
+      ],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-29T23:57:37.2448081Z",
+      "status": "In development",
+      "modified": "2026-12-29T23:57:37.2448081Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
+    {
+      "id": 582961,
+      "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+      "description": "<p>Microsoft Edge is updating the downloads experience on Windows and macOS.</p>\n<p>When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’.</p>\n<p>Today, Edge can show a pop-up when a download starts, but it doesn’t show one when downloads finish. This update adds a pop-up that briefly opens the Downloads menu when downloads finish. The existing start pop-up remains available. In Settings &gt; Downloads, users can turn either pop-up on or off independently.</p>\n<p>Users can now ‘undo' removing an item from the downloads list. Existing download policies continue to apply.</p>",
+      "cloudInstances": [
+        "Worldwide (Standard Multi-Tenant)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac"
+      ],
+      "releaseRings": [
+        "General Availability"
+      ],
+      "moreInfoUrls": [],
+      "products": [
+        "Microsoft Edge"
+      ],
+      "generalAvailabilityDate": "2027-01",
+      "previewAvailabilityDate": null,
+      "created": "2026-12-29T23:57:24.4262553Z",
+      "status": "In development",
+      "modified": "2026-12-29T23:57:24.4262553Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2027,
+          "month": "January"
+        }
+      ]
+    },
+    {
       "id": 583881,
       "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
       "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p>\n<ul>\n<li>Share from the workflows page or the designer.</li>\n<li>Review the connections the workflow uses and their permissions before sharing.</li>\n<li>See who the workflow is shared with when reopening Share.</li>\n<li>Co-owners can edit and run the workflow.</li>\n</ul>",
@@ -16197,7 +16293,7 @@
     {
       "id": 576279,
       "title": "Power Apps: Model-driven apps - Use row summaries in US Government clouds",
-      "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
+      "description": "<p>Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments while meeting their applicable compliance and data-boundary requirements.</p>\n<p>Admins and makers enable and configure row summaries for users in their model-driven apps.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2701.2</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
       "cloudInstances": [
         "GCC",
         "GCC High"
@@ -16216,7 +16312,7 @@
       "previewAvailabilityDate": null,
       "created": "2026-10-23T23:10:38.2374400Z",
       "status": "In development",
-      "modified": "2026-12-11T23:02:19.0892624Z",
+      "modified": "2026-12-29T23:57:56.9998437Z",
       "locale": null,
       "availabilities": [
         {
@@ -17116,7 +17212,7 @@
     {
       "id": 576285,
       "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
-      "description": "<p>Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience.</p>\n<p>This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity.</p>\n<p>Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
+      "description": "<p>Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience.</p>\n<p>This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity.</p>\n<p>Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2612.2</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
       "cloudInstances": [
         "Worldwide (Standard Multi-Tenant)"
       ],
@@ -17133,17 +17229,17 @@
       "products": [
         "Power Apps"
       ],
-      "generalAvailabilityDate": "2027-03",
+      "generalAvailabilityDate": "2027-02",
       "previewAvailabilityDate": "2026-12",
       "created": "2026-10-23T21:59:27.9147925Z",
       "status": "In development",
-      "modified": "2026-11-19T23:44:17.4018308Z",
+      "modified": "2026-12-29T23:57:46.7146126Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
           "year": 2027,
-          "month": "March"
+          "month": "February"
         },
         {
           "ring": "Preview",
