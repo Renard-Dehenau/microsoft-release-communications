@@ -3,6 +3,12 @@ name: Export Microsoft release communications
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'src/export_release_communications.py'
+      - 'src/history_partitions.py'
+      - '.github/workflows/export-release-communications.yml'
   workflow_dispatch:
 
   schedule:
@@ -54,7 +60,7 @@ jobs:
 
       - name: Run tests
         run: |
-          pytest -q
+          python -m pytest -q
 
       - name: Download and transform sources
         run: |
@@ -97,6 +103,14 @@ jobs:
           else:
               assert not total['RemovedFromSnapshotRecords']
           assert (base / 'release-communications-statistics-history.csv').is_file()
+          import json
+          from src.history_partitions import manifest_for
+          history = manifest_for(Path('data/history/microsoft-release-communications-history.csv'))
+          summary = json.loads((base / 'last-run.json').read_text(encoding='utf-8-sig'))
+          assert history['Rows'] == summary['HistoryRows']
+          assert len(history['Parts']) == summary['HistoryParts']
+          assert summary['PublishedRecords'] == int(total['PublishedRecords'])
+          print(f"Verified {history['Rows']} daily snapshots across {len(history['Parts'])} history parts")
           PY
 
       - name: Commit updated datasets
@@ -112,10 +126,11 @@ jobs:
           git add \
             data/raw \
             data/normalized \
-            data/history \
+            'data/history/microsoft-release-communications-history*' \
             data/rejected \
             data/metadata
 
+          python src/history_partitions.py
           if git diff --cached --quiet; then
             echo "No changes detected."
             exit 0

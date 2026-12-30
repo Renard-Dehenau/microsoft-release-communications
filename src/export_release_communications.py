@@ -1,4 +1,6 @@
+import csv
 import hashlib
+import io
 import html
 import json
 import re
@@ -16,6 +18,12 @@ import requests
 
 from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
+
+
+if __package__:
+    from . import history_partitions as partitions
+else:
+    import history_partitions as partitions
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -946,48 +954,43 @@ def write_csv(
     return dataframe
 
 
-def update_history(
-    current: pd.DataFrame,
-) -> None:
+def update_history(current: pd.DataFrame) -> dict:
+    """Preserve the latest observation per RecordId and UTC snapshot day."""
     if current.empty:
-        return
-
+        raise ValueError("Refusing to publish an empty communications snapshot")
     snapshot = current.copy()
+    snapshot.insert(0, "SnapshotDate", utc_now().date().isoformat())
+    columns = list(snapshot.columns)
+    csv.field_size_limit(max(csv.field_size_limit(), partitions.MAX_BYTES))
+    records = {}
 
-    snapshot.insert(
-        0,
-        "SnapshotDate",
-        utc_now().date().isoformat(),
-    )
+    def add(rows, *, existing):
+        for row in rows:
+            if (None in row or None in row.values() or not row["RecordId"]
+                    or not row["SnapshotDate"] or not row["ContentHash"]):
+                raise ValueError("Malformed communications history row")
+            key = row["RecordId"], row["SnapshotDate"]
+            if existing and key in records:
+                raise ValueError("Duplicate daily snapshot in stored history")
+            records[key] = row
 
-    if HISTORY_OUTPUT.exists():
-        history = pd.read_csv(
-            HISTORY_OUTPUT,
-            dtype=str,
-            keep_default_na=False,
-        )
-    else:
-        history = pd.DataFrame()
+    if partitions.partitioned(HISTORY_OUTPUT):
+        add(partitions.iter_rows(HISTORY_OUTPUT, columns), existing=True)
+    elif HISTORY_OUTPUT.is_file():
+        with HISTORY_OUTPUT.open(encoding="utf-8-sig", newline="") as src:
+            reader = csv.DictReader(src, strict=True)
+            if reader.fieldnames != columns:
+                raise ValueError("Unexpected communications history columns")
+            add(reader, existing=True)
+    elif METADATA_OUTPUT.exists():
+        raise ValueError("Missing previous communications history. Restore the last verified export.")
 
-    combined = pd.concat(
-        [history, snapshot],
-        ignore_index=True,
-    )
-
-    combined = combined.drop_duplicates(
-        subset=[
-            "RecordId",
-            "SnapshotDate",
-        ],
-        keep="last",
-    )
-
-    combined.to_csv(
-        HISTORY_OUTPUT,
-        index=False,
-        encoding="utf-8",
-        lineterminator="\n",
-    )
+    # Use pandas' CSV conversion for dates, booleans and empty values, as in the
+    # current table. Keep old fields as text, including quoted JSON and line breaks.
+    incoming = io.StringIO(snapshot.to_csv(index=False, lineterminator="\r\n"), newline="")
+    add(csv.DictReader(incoming, strict=True), existing=False)
+    partitions.write_parts(HISTORY_OUTPUT, columns, records.values())
+    return partitions.manifest_for(HISTORY_OUTPUT)
 
 
 def write_run_statistics(previous, current, rejected, started_at):
@@ -1207,7 +1210,7 @@ def main() -> int:
         AZURE_OUTPUT,
     )
 
-    update_history(combined_dataframe)
+    history = update_history(combined_dataframe)
     write_run_statistics(previous_records, combined_dataframe, rejected, started_at)
 
     pd.DataFrame(rejected).to_csv(
@@ -1244,9 +1247,10 @@ def main() -> int:
         "AzureOutput": str(
             AZURE_OUTPUT.relative_to(ROOT)
         ),
-        "HistoryOutput": str(
-            HISTORY_OUTPUT.relative_to(ROOT)
-        ),
+        "HistoryOutput": (HISTORY_OUTPUT.with_suffix("") / "manifest.json").relative_to(ROOT).as_posix(),
+        "HistoryRows": history["Rows"],
+        "HistoryParts": len(history["Parts"]),
+        "PublishedRecords": len(combined_dataframe),
         "Sources": source_metadata,
     }
 
