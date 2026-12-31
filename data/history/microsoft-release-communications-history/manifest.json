@@ -38,7 +38,7 @@
     "ExtractedAt",
     "RawPayload"
   ],
-  "Rows": 42352,
+  "Rows": 44878,
   "Parts": [
     {
       "File": "part-000001.csv.gz",
@@ -56,10 +56,10 @@
     },
     {
       "File": "part-000003.csv.gz",
-      "Rows": 10844,
-      "Bytes": 4354381,
-      "CsvBytes": 27144997,
-      "Sha256": "a811a1b5a75c105ae9fa87117d482fad3ea2158dd5f4a480a27687080e80b90a"
+      "Rows": 13370,
+      "Bytes": 5384870,
+      "CsvBytes": 33584274,
+      "Sha256": "e1ec922e03ca4a8b31fc08a6e83f65b6fc4438bcdaf29b8e6ed04da639eae0bf"
     }
   ]
 }

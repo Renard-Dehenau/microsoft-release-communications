@@ -720,10 +720,14 @@
       "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
       "description": "<p>Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want.</p>",
       "cloudInstances": [
-        "Worldwide (Standard Multi-Tenant)"
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD"
       ],
       "platforms": [
-        "Desktop"
+        "Desktop",
+        "Web"
       ],
       "releaseRings": [
         "General Availability"
@@ -732,15 +736,20 @@
       "products": [
         "Microsoft Teams"
       ],
-      "generalAvailabilityDate": "2027-02",
-      "previewAvailabilityDate": null,
+      "generalAvailabilityDate": "2027-03",
+      "previewAvailabilityDate": "2027-02",
       "created": "2026-12-23T00:11:16.4098198Z",
       "status": "In development",
-      "modified": "2026-12-23T00:11:16.4098198Z",
+      "modified": "2026-12-30T23:59:26.6834423Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
+          "year": 2027,
+          "month": "March"
+        },
+        {
+          "ring": "Preview",
           "year": 2027,
           "month": "February"
         }
@@ -35265,8 +35274,8 @@
       "generalAvailabilityDate": "2026-10",
       "previewAvailabilityDate": null,
       "created": "2026-09-16T22:57:03.3982718Z",
-      "status": "In development",
-      "modified": "2026-09-16T22:57:03.3982718Z",
+      "status": "Rolling out",
+      "modified": "2026-12-30T23:59:34.6632191Z",
       "locale": null,
       "availabilities": [
         {
