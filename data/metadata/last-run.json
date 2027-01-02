@@ -1,7 +1,7 @@
 {
   "Pipeline": "microsoft-release-communications",
-  "StartedAt": "2027-01-01T13:35:48Z",
-  "CompletedAt": "2027-01-01T13:36:03Z",
+  "StartedAt": "2027-01-02T12:08:32Z",
+  "CompletedAt": "2027-01-02T12:08:46Z",
   "SchemaVersion": "1.0",
   "TotalAcceptedRecords": 2526,
   "TotalRejectedRecords": 0,
@@ -9,7 +9,7 @@
   "M365Output": "data/normalized/m365-release-communications.csv",
   "AzureOutput": "data/normalized/azure-release-communications.csv",
   "HistoryOutput": "data/history/microsoft-release-communications-history/manifest.json",
-  "HistoryRows": 47404,
+  "HistoryRows": 49930,
   "HistoryParts": 4,
   "PublishedRecords": 2526,
   "Sources": [
@@ -26,7 +26,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2027-01-01T13:35:52Z"
+      "DownloadedAt": "2027-01-02T12:08:35Z"
     },
     {
       "SourceKey": "AZURE",
@@ -41,7 +41,7 @@
       "ContentType": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
       "ETag": null,
       "LastModified": null,
-      "DownloadedAt": "2027-01-01T13:35:54Z"
+      "DownloadedAt": "2027-01-02T12:08:39Z"
     }
   ]
 }
